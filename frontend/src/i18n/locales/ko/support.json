@@ -1,0 +1,141 @@
+{
+  "call": {
+    "status": {
+      "requested": "요청",
+      "assigned": "배차 완료",
+      "waiting_pickup": "차량 이동 중",
+      "on_board": "탑승 중",
+      "completed": "운행 완료",
+      "cancelled_rider": "승객 취소",
+      "cancelled_system": "시스템 취소",
+      "no_show": "노쇼"
+    },
+    "bookingType": {
+      "on_demand": "호출",
+      "reservation": "예약"
+    },
+    "channel": {
+      "app": "앱",
+      "phone": "전화",
+      "staff": "직원"
+    },
+    "stage": {
+      "in_progress": "진행 중",
+      "reserved": "예약",
+      "completed": "완료"
+    },
+    "field": {
+      "requestedAt": "요청 시각",
+      "bookingType": "유형",
+      "reservedFor": "예약 시각",
+      "nickname": "닉네임",
+      "passengerId": "승객 ID",
+      "phoneLast4": "전화번호 뒷자리",
+      "status": "상태",
+      "vehiclePlate": "차량 번호",
+      "vehicleName": "호차",
+      "pickupStop": "승차 정류장",
+      "dropoffStop": "하차 정류장",
+      "pickupDropoff": "승차 / 하차 시각",
+      "channel": "접수 경로",
+      "operator": "운수사",
+      "vehicle": "호차",
+      "passenger": "승객",
+      "partySize": "인원",
+      "reservationDate": "날짜",
+      "reservationTime": "시각",
+      "estimatedWait": "예상 대기 시간",
+      "pickupWindow": "승차 예정 시간대",
+      "cancelReason": "취소 사유",
+      "registeredBy": "등록"
+    },
+    "search": {
+      "passenger": "승객 ID",
+      "nickname": "닉네임",
+      "phone": "전화번호",
+      "vehicle": "호차"
+    },
+    "refresh": "새로 고침",
+    "register": "배차 등록",
+    "registerTitle": "배차 등록",
+    "detailTitle": "{passenger} 호출",
+    "staffRegistered": "상담원 등록",
+    "window": "{from}–{until}",
+    "windowShort": "예정 {from}–{until}",
+    "passengerSearch": "승객 ID 또는 전화번호를 입력하세요",
+    "passengerNone": "승객을 찾을 수 없습니다",
+    "newPassenger": "신규 승객",
+    "newPassengerTitle": "승객 등록",
+    "passengerCreated": "승객 {id}이(가) 등록되었습니다",
+    "mapPick": {
+      "label": "지도에서 선택",
+      "pickup": "승차",
+      "dropoff": "하차",
+      "hint": "지도에서 정류장을 선택하면 고른 항목에 입력됩니다.",
+      "mapLabel": "호출 정류장 지도"
+    },
+    "estimate": {
+      "check": "대기 시간 확인",
+      "confirm": "배차 등록",
+      "wait": "예상 대기 시간은 약 {wait}입니다 ({vehicle}). 승객에게 {from}–{until} 사이 승차를 안내한 뒤 배차 등록을 눌러 확정하세요.",
+      "none": "지금 이 호출을 받을 수 있는 차량이 없습니다. 차량을 기다리며, 30분 안에 배차되지 않으면 시스템이 취소합니다. 배차 등록을 눌러 확정하세요.",
+      "reservation": "이 시각에 예약할 수 있습니다: {from}–{until} 사이 승차. 예약 시각 20분 전에 차량이 배정됩니다. 배차 등록을 눌러 확정하세요."
+    },
+    "cancel": {
+      "action": "호출 취소",
+      "title": "이 호출을 취소할까요?",
+      "text": "승객을 태우러 가지 않습니다. 취소는 되돌릴 수 없습니다.",
+      "note": "메모",
+      "keep": "유지",
+      "done": "호출이 취소되었습니다"
+    },
+    "cancelReason": {
+      "rider_request": "승객 요청",
+      "duplicate": "중복 호출",
+      "entered_by_mistake": "잘못 입력",
+      "other": "기타"
+    },
+    "reason": {
+      "rider_request": "승객 요청",
+      "duplicate": "중복 호출",
+      "entered_by_mistake": "잘못 입력",
+      "rider_cancelled": "승객이 앱에서 취소",
+      "no_vehicle_available": "배차 가능한 차량 없음",
+      "vehicle_withdrawn": "차량 운행 중단",
+      "simulator_restart": "서비스 재시작",
+      "quote_declined": "승객이 안내된 승차 시간대를 거절",
+      "reservation_full": "예약 시각에 여유 없음"
+    }
+  },
+  "inquiry": {
+    "type": {
+      "payment": "결제",
+      "usage": "이용 방법",
+      "lost_item": "분실물",
+      "driver": "기사",
+      "other": "기타"
+    },
+    "status": {
+      "pending": "답변 대기",
+      "answered": "답변 완료"
+    },
+    "field": {
+      "receivedAt": "접수일시",
+      "passengerId": "승객 ID",
+      "type": "유형",
+      "title": "문의 제목",
+      "status": "상태",
+      "body": "문의 내용",
+      "answer": "답변",
+      "answeredBy": "답변자",
+      "answeredAt": "답변일시"
+    },
+    "search": {
+      "title": "제목",
+      "passenger": "승객 ID"
+    },
+    "detailTitle": "{passenger} 문의",
+    "saveAnswer": "답변 저장",
+    "answerHint": "승객은 앱에서 이 답변을 봅니다. 다시 저장하면 답변이 바뀝니다."
+  }
+}

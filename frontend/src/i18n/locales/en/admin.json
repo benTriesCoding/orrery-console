@@ -1,0 +1,123 @@
+{
+  "changes": {
+    "field": {
+      "type": "Change type",
+      "fileName": "File name",
+      "applyAt": "Apply at",
+      "reason": "Reason",
+      "registered": "Registered",
+      "registeredBy": "Registered by",
+      "status": "Status",
+      "appliedAt": "Applied at",
+      "contents": "Contents",
+      "operator": "Operator",
+      "file": "File"
+    },
+    "type": {
+      "schedule": "Schedule",
+      "service_areas": "Service areas",
+      "stops": "Stops",
+      "operating_rules": "Operating rules"
+    },
+    "stage": {
+      "scheduled": "Scheduled",
+      "applied": "Applied"
+    },
+    "status": {
+      "scheduled": "Scheduled",
+      "applied": "Applied",
+      "failed": "Failed"
+    },
+    "summary": {
+      "schedule": "{operator}: {blocks, plural, one {# block} other {# blocks}} for {vehicles, plural, one {# vehicle} other {# vehicles}}",
+      "service_areas": "{created, plural, =0 {no new areas} one {# new area} other {# new areas}}, {updated, plural, =0 {no changes} one {# change} other {# changes}}"
+    },
+    "failure": {
+      "unknown_vehicle": "A vehicle in the file is no longer the operator's.",
+      "not_found": "Something the change refers to no longer exists.",
+      "error": "The change could not be applied. See the server log.",
+      "other": "The change could not be applied ({code})."
+    },
+    "register": "Register change",
+    "registerTitle": "Register a scheduled change",
+    "title": "Scheduled change: {file}",
+    "intro": "Choose what the file changes and the file itself. It is checked and shown below; nothing changes until the time you choose.",
+    "typeHint": {
+      "schedule": "An operator's weekly schedule, on the .xlsx template from Operations > Schedule.",
+      "service_areas": "Service areas as a GeoJSON file, as exported on Map > Service areas."
+    },
+    "choose": "Choose file",
+    "invalid": "The file cannot be used:",
+    "checkedSchedule": "The file is fine: {blocks, plural, one {# block} other {# blocks}} for {vehicles, plural, one {# vehicle} other {# vehicles}}.",
+    "checkedAreas": "The file is fine: {created, plural, =0 {no new areas} one {# new area} other {# new areas}}, {updated, plural, =0 {no changes} one {# change} other {# changes}}.",
+    "applyHint": "The change is applied at this time (within a few seconds).",
+    "submit": "Schedule the change",
+    "scheduled": "The change applies at {time}.",
+    "delete": "Delete",
+    "deleteTitle": "Delete this scheduled change?",
+    "deleteText": "It will not be applied. This cannot be undone.",
+    "deleted": "Scheduled change deleted.",
+    "bulkDeleteTitle": "{count, plural, one {Delete # scheduled change?} other {Delete # scheduled changes?}}",
+    "bulkDeleted": "{count, plural, one {# scheduled change deleted.} other {# scheduled changes deleted.}}",
+    "historyNote": "Applied and failed changes are kept as history and cannot be deleted.",
+    "checkFor": "Select the change {file}"
+  },
+  "suspensions": {
+    "field": {
+      "title": "Title",
+      "scopeType": "Scope",
+      "inactiveType": "Suspended service",
+      "period": "Date period",
+      "time": "Time window",
+      "weekdays": "Weekdays",
+      "registered": "Registered",
+      "status": "Status",
+      "dateFrom": "First day",
+      "dateTo": "Last day",
+      "timeFrom": "From (HH:MM)",
+      "timeTo": "Until (HH:MM)"
+    },
+    "scope": {
+      "region": "Whole region",
+      "service_area": "Service areas",
+      "stop": "Stops",
+      "vehicle": "Vehicles"
+    },
+    "targets": {
+      "service_area": "Service areas to suspend",
+      "stop": "Stops to suspend",
+      "vehicle": "Vehicles to suspend"
+    },
+    "inactive": {
+      "all_service": "All service",
+      "on_demand": "On-demand calls",
+      "reservation": "Reservations"
+    },
+    "status": {
+      "planned": "Planned",
+      "active": "Active",
+      "ended": "Ended"
+    },
+    "weekday": {
+      "0": "Mon",
+      "1": "Tue",
+      "2": "Wed",
+      "3": "Thu",
+      "4": "Fri",
+      "5": "Sat",
+      "6": "Sun"
+    },
+    "allDay": "All day",
+    "everyDay": "Every day",
+    "wholeRegion": "Whole region",
+    "register": "Register suspension",
+    "newTitle": "Register a service suspension",
+    "editTitle": "Edit suspension: {title}",
+    "viewTitle": "Suspension: {title}",
+    "inactiveHint": "No new calls of this kind start or end at a suspended stop, and suspended vehicles take none. Calls already made go on.",
+    "weekdaysHint": "None chosen: every day of the period.",
+    "timeHint": "Leave both times empty for all day. Times after midnight belong to the day before, as in schedules (25:00 is 01:00 the next morning).",
+    "endedHint": "This suspension has ended. It is kept as history and cannot be changed.",
+    "registeredLine": "Registered {time} by {name}."
+  }
+}

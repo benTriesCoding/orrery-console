@@ -1,0 +1,19 @@
+{
+  "speeds_kmh": {
+    "motorway": 80,
+    "trunk": 55,
+    "primary": 40,
+    "secondary": 35,
+    "tertiary": 30,
+    "unclassified": 28,
+    "residential": 22,
+    "living_street": 10,
+    "motorway_link": 45,
+    "trunk_link": 35,
+    "primary_link": 35,
+    "secondary_link": 35,
+    "tertiary_link": 35,
+    "service": 15
+  },
+  "stop_access_kmh": 15
+}

@@ -1,0 +1,11 @@
+# Files Prettier must not reformat.
+dist/
+coverage/
+package-lock.json
+# Generated from the backend's OpenAPI document (3.3); regenerated, never edited.
+src/api/schema.d.ts
+# End-to-end test output (12.2).
+playwright-report/
+test-results/
+e2e/.data/
+dist-long/

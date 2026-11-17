@@ -1,0 +1,57 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "boundary",
+        "name": {
+          "ko": "대전 데모 서비스 권역",
+          "en": "Daejeon Demo service area"
+        },
+        "kind": "boundary",
+        "description": "Invented demo zone in Yuseong-gu (about 17.6 km2).",
+        "visible_on_map": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [127.3326, 36.3874],
+            [127.3532, 36.3924],
+            [127.3742, 36.387],
+            [127.3813, 36.3719],
+            [127.3759, 36.3559],
+            [127.3557, 36.3496],
+            [127.3347, 36.3542],
+            [127.3267, 36.3702],
+            [127.3326, 36.3874]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "green-zone",
+        "name": { "ko": "그린존", "en": "Green zone" },
+        "kind": "green_zone",
+        "description": "Invented green zone inside the demo area (about 2.5 km2).",
+        "visible_on_map": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [127.348, 36.376],
+            [127.361, 36.379],
+            [127.369, 36.37],
+            [127.36, 36.3625],
+            [127.347, 36.365],
+            [127.348, 36.376]
+          ]
+        ]
+      }
+    }
+  ]
+}

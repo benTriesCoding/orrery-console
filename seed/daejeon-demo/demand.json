@@ -1,0 +1,19 @@
+{
+  "calls_per_day": { "weekday": 300, "saturday": 220, "sunday": 170 },
+  "personas": {
+    "commuter": 0.3,
+    "student": 0.2,
+    "senior": 0.2,
+    "shift_worker": 0.1,
+    "shopper": 0.2
+  },
+  "places": {
+    "home": ["DJ2", "DJ4", "DJ13", "DJ19", "DJ20", "DJ22", "DJ23", "DJ26", "DJ27", "DJ30", "DJ36", "DJ39"],
+    "work": ["DJ1", "DJ5", "DJ18", "DJ24", "DJ32"],
+    "school": ["DJ7", "DJ17", "DJ34", "DJ3"],
+    "clinic": ["DJ8", "DJ16", "DJ21", "DJ28"],
+    "market": ["DJ9", "DJ14", "DJ15", "DJ33", "DJ35"],
+    "leisure": ["DJ6", "DJ10", "DJ11", "DJ25", "DJ29", "DJ37"],
+    "transit": ["DJ40"]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "map": {
+    "label": "실시간 지도"
+  },
+  "connection": {
+    "live": "실시간",
+    "connecting": "연결 중…",
+    "offline": "오프라인",
+    "unavailable": "사용할 수 없음",
+    "lost": "실시간 연결이 끊어졌습니다 — 다시 연결하는 중…",
+    "refused": "이 지역의 실시간 업데이트를 사용할 수 없습니다. 페이지를 새로 고쳐 다시 시도하세요."
+  },
+  "status": {
+    "in_service": "운행 중",
+    "idle": "대기",
+    "returning": "복귀 중",
+    "on_break": "휴식",
+    "offline": "오프라인"
+  },
+  "stopType": {
+    "on_demand": "즉시 호출 정류장",
+    "reservation": "예약 정류장",
+    "both": "즉시·예약 정류장",
+    "inactive": "운영 중지 정류장"
+  },
+  "legend": {
+    "title": "범례",
+    "show": "범례 보기",
+    "hide": "범례 숨기기",
+    "waiting": "대기 승객",
+    "destination": "하차 예정 승객",
+    "route": "예정 경로",
+    "suspended": "운행 중지로 멈춤"
+  },
+  "riders": {
+    "waiting": "{count, plural, other {대기 승객 #명}}",
+    "destination": "{count, plural, other {하차 예정 승객 #명}}"
+  },
+  "toolbar": {
+    "search": "정류장 찾기",
+    "noMatch": "일치하는 정류장이 없습니다",
+    "layers": "지도 레이어",
+    "layer": {
+      "serviceAreas": "운행 구역",
+      "stops": "정류장",
+      "vehicles": "차량",
+      "waiting": "대기 승객",
+      "destinations": "하차 예정지",
+      "routes": "경로"
+    },
+    "vehicles": "표시할 차량",
+    "vehiclesCount": "차량 {total}대 중 {shown}대",
+    "vehiclesNone": "표시된 차량 없음"
+  },
+  "vehicle": {
+    "plate": "차량 번호",
+    "driver": "운전자",
+    "status": "상태",
+    "onBoard": "탑승 인원",
+    "waiting": "배차 대기 승객",
+    "nextStop": "다음 정류장",
+    "tripHistory": "운행 내역"
+  },
+  "stats": {
+    "title": "주요 지표",
+    "today": "오늘",
+    "week": "이번 주",
+    "month": "이번 달",
+    "completed": "완료된 호출",
+    "calls": "호출",
+    "avgWait": "평균 대기 시간",
+    "distance": "운행 거리"
+  },
+  "realtime": {
+    "title": "실시간 현황",
+    "chip": {
+      "live": "운행",
+      "on_break": "휴식",
+      "offline": "오프라인"
+    },
+    "onBoard": "탑승 {count}명",
+    "waiting": "대기 {count}명",
+    "track": "추적",
+    "stop": "중지",
+    "trackLabel": "지도에서 {name} 추적",
+    "stopLabel": "{name} 추적 중지",
+    "empty": "아직 차량이 없습니다"
+  },
+  "events": {
+    "title": "이벤트 로그",
+    "empty": "아직 이벤트가 없습니다",
+    "message": {
+      "call_created": "{booking_type, select, reservation {예약} other {호출}} 접수: {pickup_stop} → {dropoff_stop}, {party_size}명",
+      "dispatch_assigned": "{replanned, select, yes {재배차로 {vehicle} 배정, 약 {wait} 후 승차 예정} other {{vehicle} 배차, 약 {wait} 후 승차 예정}}",
+      "vehicle_arrived": "{vehicle} {stop} 도착",
+      "passenger_boarded": "{vehicle} {stop}에서 {party_size}명 승차",
+      "passenger_alighted": "{vehicle} {stop}에서 {party_size}명 하차",
+      "vehicle_departed": "{vehicle} {stop} 출발, 다음 {next_stop}",
+      "call_cancelled": "{reason, select, quote_declined {승객이 약 {wait} 후 승차 안내를 거절} reservation_full {예약 불가: 해당 시각에 여유 없음} other {{by, select, rider {승객} staff {상담원} other {시스템}} 요청으로 호출 취소}}",
+      "no_show": "{stop}에서 승객 미탑승(노쇼)",
+      "vehicle_status_changed": "{vehicle} 상태 변경: {from} → {to}"
+    }
+  },
+  "suspended": "운행 중지: {titles}"
+}

@@ -1,0 +1,24 @@
+/* Long module and page names wrap onto a second line instead of being cut off with "..."
+   (NFR-I18N-10, D-182): Ant Design's inline menu gives every entry one 40 px line. */
+.orrery-sidebar .ant-menu-inline .ant-menu-item,
+.orrery-sidebar .ant-menu-inline .ant-menu-submenu-title {
+  height: auto;
+  min-height: 40px;
+  line-height: 20px;
+  padding-block: 10px;
+}
+
+.orrery-sidebar .ant-menu-inline .ant-menu-title-content {
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+}
+
+/* The All / Favorites switch at the bottom. */
+.orrery-sidebar .ant-segmented-item-label {
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+  line-height: 18px;
+  padding-block: 2px;
+}

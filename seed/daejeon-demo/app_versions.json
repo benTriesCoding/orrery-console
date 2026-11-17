@@ -1,0 +1,46 @@
+[
+  {
+    "key": "rider-android-100",
+    "app": "rider",
+    "platform": "android",
+    "version_name": "1.0.0",
+    "version_code": 100,
+    "min_required_code": 100,
+    "download_url": "https://example.com/demo/rider/android",
+    "released_at": "2026-09-01T01:00:00Z",
+    "release_notes": "First demo release."
+  },
+  {
+    "key": "rider-android-110",
+    "app": "rider",
+    "platform": "android",
+    "version_name": "1.1.0",
+    "version_code": 110,
+    "min_required_code": 100,
+    "download_url": "https://example.com/demo/rider/android",
+    "released_at": "2026-10-01T01:00:00Z",
+    "release_notes": "Reservations up to 7 days ahead.\nSmaller fixes."
+  },
+  {
+    "key": "rider-ios-110",
+    "app": "rider",
+    "platform": "ios",
+    "version_name": "1.1.0",
+    "version_code": 110,
+    "min_required_code": 105,
+    "download_url": "https://example.com/demo/rider/ios",
+    "released_at": "2026-10-02T01:00:00Z",
+    "release_notes": "Reservations up to 7 days ahead."
+  },
+  {
+    "key": "driver-android-200",
+    "app": "driver",
+    "platform": "android",
+    "version_name": "2.0.0",
+    "version_code": 200,
+    "min_required_code": 200,
+    "download_url": "https://example.com/demo/driver/android",
+    "released_at": "2026-09-15T01:00:00Z",
+    "release_notes": "New stop list for drivers."
+  }
+]

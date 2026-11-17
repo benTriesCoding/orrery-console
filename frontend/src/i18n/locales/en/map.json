@@ -1,0 +1,112 @@
+{
+  "stops": {
+    "field": {
+      "code": "Stop ID",
+      "callType": "Call type",
+      "category": "Category",
+      "status": "Status",
+      "name": "Name",
+      "details": "Details",
+      "nameIn": "Name ({language})",
+      "directionIn": "Direction ({language})",
+      "area": "Service area",
+      "lat": "Latitude",
+      "lng": "Longitude"
+    },
+    "callType": {
+      "on_demand": "On-demand",
+      "reservation": "Reservation",
+      "both": "On-demand and reservation"
+    },
+    "category": {
+      "existing": "Existing",
+      "new": "New",
+      "temporary": "Temporary"
+    },
+    "status": {
+      "permanent": "Permanent",
+      "temporary": "Temporary",
+      "inactive": "Inactive"
+    },
+    "mapLabel": "Map of the listed stops",
+    "onMap": "{count, plural, one {The map shows the # stop in the list.} other {The map shows the # stops in the list.}}",
+    "legend": "Legend",
+    "add": "Add stop",
+    "placeHint": "Click the map where the new stop goes.",
+    "newTitle": "New stop",
+    "title": "Stop {code}: {name}",
+    "changed": "Last changed {time}",
+    "edit": "Edit",
+    "view": "View",
+    "editFor": "Edit stop {code}",
+    "viewFor": "View stop {code}",
+    "directionHint": "Optional, e.g. towards the station",
+    "noArea": "None",
+    "moveHint": "You can also select the stop in the list and drag its marker on the map.",
+    "dragHint": "Select a stop to drag its marker to a new place.",
+    "moveTitle": "Move stop {code} here?",
+    "moveText": "{name} moves to where you dropped it. New calls use the new place.",
+    "moveOk": "Move",
+    "moved": "Stop {code} moved."
+  },
+  "areas": {
+    "legend": "Legend",
+    "field": {
+      "region": "Region",
+      "name": "Name",
+      "nameIn": "Name ({language})",
+      "kind": "Kind",
+      "description": "Description",
+      "polygon": "Polygon",
+      "visible": "Show on map",
+      "registered": "Registered"
+    },
+    "kind": {
+      "boundary": "Service boundary",
+      "green_zone": "Green zone",
+      "restricted": "Restricted area",
+      "other": "Other"
+    },
+    "title": "Service area: {name}",
+    "registered": "Registered {time}",
+    "changed": "Last changed {time}",
+    "visibleHint": "When on, the area is drawn on the live map and on the map of this page.",
+    "copy": "Copy GeoJSON",
+    "copyFor": "Copy the GeoJSON of {name}",
+    "copied": "The GeoJSON of {name} is on the clipboard.",
+    "copyFailed": "The GeoJSON could not be copied. Allow clipboard access and try again.",
+    "visibleFor": "Show {name} on the map",
+    "shown": "{name} is shown on the maps.",
+    "hidden": "{name} is no longer shown on the maps.",
+    "mapLabel": "Map of the ticked service areas",
+    "onMap": "{shown, plural, =0 {The map shows none of the {count} areas in the list: none is ticked.} one {The map shows # of the {count} areas in the list (the ticked ones).} other {The map shows # of the {count} areas in the list (the ticked ones).}}",
+    "register": "Register area",
+    "newTitle": "New service area",
+    "importGeoJson": "Import GeoJSON",
+    "exportGeoJson": "Export GeoJSON",
+    "shape": {
+      "corners": "{count, plural, =0 {No corners yet} one {# corner} other {# corners}}",
+      "undo": "Undo",
+      "clear": "Clear",
+      "mapLabel": "Map for drawing the area",
+      "corner": "Corner {n}",
+      "midpoint": "Add a corner after corner {n}",
+      "hint": "Click the map to add corners. Drag a corner to move it; click or drag a round handle to add a corner there; right-click a corner, or select it with Tab and press Delete, to remove it.",
+      "notEditable": "This area has several parts or holes, so it cannot be drawn here. To change its shape, import a GeoJSON file."
+    },
+    "import": {
+      "title": "Import service areas",
+      "intro": "Choose a GeoJSON file (at most 2 MB, 100 areas). Areas whose id is already in this region are updated, so an exported file can be edited and imported again; the others are added. Nothing changes until you press Import.",
+      "choose": "Choose file",
+      "invalid": "The file cannot be imported:",
+      "problem": "Area {n} – {field}: {message}",
+      "ready": "Ready to import: {created, plural, =0 {no new areas} one {# new area} other {# new areas}}, {updated, plural, =0 {no changes} one {# change} other {# changes}}.",
+      "action": "Import does",
+      "create": "Add",
+      "update": "Update",
+      "mapLabel": "Map of the areas in the file",
+      "submit": "Import",
+      "done": "Imported: {created, plural, =0 {no new areas} one {# new area} other {# new areas}}, {updated, plural, =0 {no changes} one {# change} other {# changes}}."
+    }
+  }
+}

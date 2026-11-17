@@ -1,0 +1,31 @@
+{
+  "names": [
+    {
+      "faker_locale": "en_US",
+      "share": 80,
+      "style": "user_name"
+    },
+    {
+      "faker_locale": "es_MX",
+      "share": 20,
+      "style": "given_name_number"
+    }
+  ],
+  "phones": [
+    {
+      "prefix": "(916) 555-01",
+      "first": 0,
+      "digits": 2
+    },
+    {
+      "prefix": "(279) 555-01",
+      "first": 0,
+      "digits": 2
+    },
+    {
+      "prefix": "(530) 555-01",
+      "first": 0,
+      "digits": 2
+    }
+  ]
+}

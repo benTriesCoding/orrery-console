@@ -1,0 +1,7 @@
+{
+  "names": [
+    { "faker_locale": "ko_KR", "share": 85, "style": "given_name_number" },
+    { "faker_locale": "en_US", "share": 15, "style": "user_name" }
+  ],
+  "phones": [{ "prefix": "010-0000-", "first": 1001, "digits": 4 }]
+}

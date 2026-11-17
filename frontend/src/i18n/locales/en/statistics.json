@@ -1,0 +1,112 @@
+{
+  "period": "{from} – {to} ({zone})",
+  "ownFleet": "Figures for your operator's vehicles only.",
+  "definitionHint": "Point at a card, or focus it with Tab, to see how it is calculated.",
+  "filter": {
+    "operator": "Operator"
+  },
+  "group": {
+    "demand": "Demand",
+    "service": "Service",
+    "efficiency": "Efficiency"
+  },
+  "unit": {
+    "ridersPerVehicle": "riders per vehicle"
+  },
+  "kpi": {
+    "calls": {
+      "label": "Calls",
+      "definition": "Calls requested in the period, whatever their outcome."
+    },
+    "completedTrips": {
+      "label": "Completed trips",
+      "definition": "Calls requested in the period that ended with the riders dropped off."
+    },
+    "ridersServed": {
+      "label": "Riders served",
+      "definition": "Sum of the party sizes of the completed calls."
+    },
+    "cancellations": {
+      "label": "Cancellations",
+      "definition": "Calls cancelled by the rider or by the system."
+    },
+    "noShows": {
+      "label": "No-shows",
+      "definition": "Calls where the rider did not board within the allowed time."
+    },
+    "distance": {
+      "label": "Distance driven",
+      "definition": "Total distance of the vehicle trips that started in the period."
+    },
+    "avgWait": {
+      "label": "Average wait",
+      "definition": "Mean time from the request (or the reserved time) to pickup, over completed calls."
+    },
+    "avgExpectedWaitCancelled": {
+      "label": "Expected wait of cancelled calls",
+      "definition": "Mean wait the system had estimated for the calls that were then cancelled."
+    },
+    "detourDistance": {
+      "label": "Detour rate (distance)",
+      "definition": "How much farther completed calls travelled on board than the direct distance, on average."
+    },
+    "detourTime": {
+      "label": "Detour rate (time)",
+      "definition": "How much longer completed calls spent on board than a direct ride, on average."
+    },
+    "occupancy": {
+      "label": "Occupancy",
+      "definition": "Rider-hours on board divided by in-service vehicle-hours (breaks excluded): the average number of riders per vehicle."
+    },
+    "poolingRatio": {
+      "label": "Pooling ratio",
+      "definition": "Share of completed calls that shared the vehicle with at least one other call."
+    }
+  },
+  "charts": {
+    "title": "Charts",
+    "noCalls": "No calls in this period.",
+    "view": {
+      "label": "View of {title}",
+      "chart": "Chart",
+      "table": "Table"
+    },
+    "series": {
+      "calls": "Calls",
+      "completed": "Completed"
+    },
+    "column": {
+      "outcome": "Outcome",
+      "calls": "Calls",
+      "completed": "Completed calls",
+      "share": "Share",
+      "hour": "Hour",
+      "day": "Day"
+    },
+    "outcomes": {
+      "title": "Calls by outcome",
+      "caption": "{count, plural, one {# call} other {# calls}} in the period"
+    },
+    "outcome": {
+      "completed": "Completed",
+      "cancelled_rider": "Cancelled by rider",
+      "cancelled_system": "Cancelled by system",
+      "no_show": "No-show",
+      "open": "Not finished yet"
+    },
+    "pooling": {
+      "title": "Pooling ratio",
+      "caption": "Of {count, plural, one {# completed call} other {# completed calls}}",
+      "pooled": "Shared the vehicle",
+      "solo": "Rode alone",
+      "centre": "pooled"
+    },
+    "hours": {
+      "title": "Calls by hour of day",
+      "busiest": "Busiest: {hours} ({count, plural, one {# call} other {# calls}})"
+    },
+    "daily": {
+      "title": "Daily trend"
+    }
+  }
+}

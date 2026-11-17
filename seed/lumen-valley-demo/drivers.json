@@ -1,0 +1,57 @@
+[
+  {
+    "key": "driver-1",
+    "operator": "valley-shuttle",
+    "name": "Alex Moreno",
+    "phone": "(209) 555-0101",
+    "default_vehicle": "LV01",
+    "registered_at": "2026-02-10T08:00:00Z"
+  },
+  {
+    "key": "driver-2",
+    "operator": "valley-shuttle",
+    "name": "Jordan Patel",
+    "phone": "(209) 555-0102",
+    "default_vehicle": "LV02",
+    "registered_at": "2026-02-10T08:00:00Z"
+  },
+  {
+    "key": "driver-3",
+    "operator": "valley-shuttle",
+    "name": "Casey Nguyen",
+    "phone": "(209) 555-0103",
+    "default_vehicle": "LV03",
+    "registered_at": "2026-02-10T08:00:00Z"
+  },
+  {
+    "key": "driver-4",
+    "operator": "valley-shuttle",
+    "name": "Riley Brooks",
+    "phone": "(209) 555-0104",
+    "default_vehicle": "LV04",
+    "registered_at": "2026-02-10T08:00:00Z"
+  },
+  {
+    "key": "driver-5",
+    "operator": "valley-shuttle",
+    "name": "Morgan Ellis",
+    "phone": "(209) 555-0105",
+    "default_vehicle": "LV05",
+    "registered_at": "2026-02-10T08:00:00Z"
+  },
+  {
+    "key": "driver-6",
+    "operator": "valley-shuttle",
+    "name": "Taylor Kim",
+    "phone": "(209) 555-0106",
+    "default_vehicle": "LV06",
+    "registered_at": "2026-02-10T08:00:00Z"
+  },
+  {
+    "key": "driver-7",
+    "operator": "valley-shuttle",
+    "name": "Jamie Ortiz",
+    "phone": "(209) 555-0107",
+    "registered_at": "2026-02-10T08:00:00Z"
+  }
+]

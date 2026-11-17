@@ -1,0 +1,18 @@
+/* Ant Design details changed for WCAG 2.1 AA contrast (NFR-USE-02, D-182); the rest of the
+   colours are theme tokens in theme.ts. */
+
+/* The pagination's "•••" (jump five pages) is a working link, not a disabled control,
+   but Ant Design draws it in the disabled grey (1.8:1). "body" makes this rule win over
+   Ant Design's own, which has four classes and is added to the page later. */
+body
+  .ant-pagination
+  .ant-pagination-jump-prev
+  .ant-pagination-item-container
+  .ant-pagination-item-ellipsis,
+body
+  .ant-pagination
+  .ant-pagination-jump-next
+  .ant-pagination-item-container
+  .ant-pagination-item-ellipsis {
+  color: rgba(0, 0, 0, 0.55);
+}

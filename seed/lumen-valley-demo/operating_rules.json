@@ -1,0 +1,9 @@
+[
+  {
+    "operator": "valley-shuttle",
+    "max_wait_s": 3600,
+    "max_detour_pct": 50,
+    "arrival_notice_s": 180,
+    "arrival_notice_m": 500
+  }
+]

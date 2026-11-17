@@ -1,0 +1,83 @@
+# Tool settings for the Orrery backend. Dependencies are pinned in
+# requirements.txt / requirements-dev.txt, not here.
+
+[project]
+name = "orrery-backend"
+version = "0.3.0"
+description = "Orrery Console - backend API"
+requires-python = "==3.12.*"
+
+# ---------------------------------------------------------------- ruff
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = [
+  "E",   # pycodestyle errors
+  "W",   # pycodestyle warnings
+  "F",   # pyflakes (unused imports, undefined names)
+  "I",   # import sorting
+  "B",   # bugbear (likely bugs)
+  "UP",  # modern Python syntax
+  "SIM", # simplifications
+  "C4",  # comprehensions
+  "RUF", # ruff-specific rules
+]
+ignore = [
+  "B008",   # FastAPI uses Depends(...) in default arguments by design
+  "RUF001",
+  "RUF002",
+  "RUF003", # allow Korean text and typographic characters
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["app", "simulator"]
+known-third-party = ["alembic"]          # the local alembic/ folder is not our package
+
+[tool.ruff.format]
+quote-style = "double"
+
+# ---------------------------------------------------------------- mypy
+# Normal checking for all of app/; strict checking for app/schemas, app/providers
+# and the simulator package (NFR-MNT-01). "strict" cannot be set per package, so the
+# strict flags are listed one by one in the override below.
+[tool.mypy]
+python_version = "3.12"
+plugins = ["pydantic.mypy"]
+check_untyped_defs = true
+warn_redundant_casts = true
+warn_unused_ignores = true
+no_implicit_optional = true
+
+[[tool.mypy.overrides]]
+module = [
+  "app.schemas",
+  "app.schemas.*",
+  "app.providers",
+  "app.providers.*",
+  "simulator",
+  "simulator.*",
+]
+disallow_untyped_defs = true
+disallow_incomplete_defs = true
+disallow_untyped_calls = true
+disallow_untyped_decorators = true
+disallow_any_generics = true
+disallow_subclassing_any = true
+warn_return_any = true
+no_implicit_reexport = true
+strict_equality = true
+
+[tool.pydantic-mypy]
+init_forbid_extra = true
+init_typed = true
+warn_required_dynamic_aliases = true
+
+# ---------------------------------------------------------------- pytest
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+addopts = "-ra -q"

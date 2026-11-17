@@ -1,0 +1,195 @@
+{
+  "notices": [
+    {
+      "key": "notice-welcome-ko",
+      "locale": "ko",
+      "title": "수요응답형 버스 데모 서비스 안내",
+      "body": "<p>데모 지역에서 <strong>수요응답형 버스</strong> 시범 서비스를 운영합니다.</p><ul><li><p>운행 시간: 매일 06:00 - 22:00</p></li><li><p>앱에서 출발 정류장과 도착 정류장을 선택해 호출하세요.</p></li></ul><p>이 공지는 데모용으로 만든 가상의 내용입니다.</p>",
+      "status": "on"
+    },
+    {
+      "key": "notice-holiday-ko",
+      "locale": "ko",
+      "title": "공휴일 운행 시간 변경 안내",
+      "body": "<p>공휴일에는 운행 시간이 <strong>08:00 - 20:00</strong>으로 단축됩니다.</p><p>예약 호출은 기존과 같이 이용할 수 있습니다.</p>",
+      "status": "on"
+    },
+    {
+      "key": "notice-app-update-ko",
+      "locale": "ko",
+      "title": "앱 업데이트 예정 안내 (작성 중)",
+      "body": "<p>다음 업데이트에서 예약 화면이 개선될 예정입니다.</p>",
+      "status": "off"
+    },
+    {
+      "key": "notice-welcome-en",
+      "locale": "en",
+      "title": "About the on-demand bus demo service",
+      "body": "<p>An <strong>on-demand bus</strong> pilot runs in the demo region.</p><ul><li><p>Service hours: daily, 06:00 - 22:00</p></li><li><p>Choose your pickup and drop-off stops in the app to call a ride.</p></li></ul><p>This notice is invented for the demo.</p>",
+      "status": "on"
+    },
+    {
+      "key": "notice-holiday-en",
+      "locale": "en",
+      "title": "Shorter service hours on public holidays",
+      "body": "<p>On public holidays the service runs from <strong>08:00 to 20:00</strong>.</p><p>Reservations work as usual.</p>",
+      "status": "on"
+    },
+    {
+      "key": "notice-app-update-en",
+      "locale": "en",
+      "title": "Coming app update (draft)",
+      "body": "<p>The next update will improve the reservation screen.</p>",
+      "status": "off"
+    }
+  ],
+  "banners": [
+    {
+      "key": "banner-service-ko",
+      "locale": "ko",
+      "title": "수요응답형 버스 데모 운행 중",
+      "image": "images/banner-service.png",
+      "link_url": "https://example.com/demo/service",
+      "status": "on"
+    },
+    {
+      "key": "banner-holiday-ko",
+      "locale": "ko",
+      "title": "공휴일 운행 시간 안내",
+      "image": "images/banner-holiday.png",
+      "status": "on"
+    },
+    {
+      "key": "banner-service-en",
+      "locale": "en",
+      "title": "On-demand buses run in the demo region",
+      "image": "images/banner-service.png",
+      "link_url": "https://example.com/demo/service",
+      "status": "on"
+    },
+    {
+      "key": "banner-holiday-en",
+      "locale": "en",
+      "title": "Service hours on public holidays",
+      "image": "images/banner-holiday.png",
+      "status": "on"
+    },
+    {
+      "key": "banner-app-en",
+      "locale": "en",
+      "title": "Reserving a ride is getting easier (draft)",
+      "image": "images/banner-app.png",
+      "status": "off"
+    }
+  ],
+  "spot_bubbles": [
+    {
+      "key": "bubble-reserve-ko",
+      "locale": "ko",
+      "title": "예약 호출도 할 수 있어요",
+      "status": "on"
+    },
+    {
+      "key": "bubble-stops-ko",
+      "locale": "ko",
+      "title": "정류장 40곳에서 승하차",
+      "status": "on"
+    },
+    {
+      "key": "bubble-reserve-en",
+      "locale": "en",
+      "title": "You can also reserve a ride",
+      "status": "on"
+    },
+    {
+      "key": "bubble-stops-en",
+      "locale": "en",
+      "title": "Board and alight at 40 stops",
+      "status": "off"
+    }
+  ],
+  "popups": [
+    {
+      "key": "popup-app-ko",
+      "locale": "ko",
+      "title": "앱에서 예약 호출을 해 보세요",
+      "popup_type": "image",
+      "image": "images/banner-app.png",
+      "status": "on"
+    },
+    {
+      "key": "popup-holiday-ko",
+      "locale": "ko",
+      "title": "공휴일 운행 안내",
+      "popup_type": "text",
+      "body": "<p>공휴일에는 <strong>08:00 - 20:00</strong>에 운행합니다.</p>",
+      "status": "on"
+    },
+    {
+      "key": "popup-app-en",
+      "locale": "en",
+      "title": "Try reserving a ride in the app",
+      "popup_type": "image",
+      "image": "images/banner-app.png",
+      "status": "on"
+    },
+    {
+      "key": "popup-holiday-en",
+      "locale": "en",
+      "title": "Holiday service hours",
+      "popup_type": "text",
+      "body": "<p>On public holidays buses run from <strong>08:00 to 20:00</strong>.</p>",
+      "status": "off"
+    }
+  ],
+  "faq": [
+    {
+      "key": "faq-call-ko",
+      "locale": "ko",
+      "category": "호출",
+      "title": "버스는 어떻게 호출하나요?",
+      "body": "<p>앱에서 출발 정류장과 도착 정류장을 고르고 <strong>호출</strong>을 누르세요. 가까운 차량이 배차됩니다.</p>",
+      "status": "on"
+    },
+    {
+      "key": "faq-reserve-ko",
+      "locale": "ko",
+      "category": "호출",
+      "title": "미리 예약할 수 있나요?",
+      "body": "<p>네. 출발 시각을 정해 예약할 수 있습니다.</p>",
+      "status": "on"
+    },
+    {
+      "key": "faq-hours-ko",
+      "locale": "ko",
+      "category": "운행",
+      "title": "운행 시간은 언제인가요?",
+      "body": "<p>매일 06:00부터 22:00까지 운행합니다.</p>",
+      "status": "on"
+    },
+    {
+      "key": "faq-call-en",
+      "locale": "en",
+      "category": "Booking",
+      "title": "How do I call a bus?",
+      "body": "<p>Choose your pickup and drop-off stops in the app and tap <strong>Call</strong>. The nearest vehicle is dispatched.</p>",
+      "status": "on"
+    },
+    {
+      "key": "faq-reserve-en",
+      "locale": "en",
+      "category": "Booking",
+      "title": "Can I book ahead?",
+      "body": "<p>Yes. Choose a departure time to reserve a ride.</p>",
+      "status": "on"
+    },
+    {
+      "key": "faq-hours-en",
+      "locale": "en",
+      "category": "Service",
+      "title": "When do the buses run?",
+      "body": "<p>Every day from 06:00 to 22:00.</p>",
+      "status": "on"
+    }
+  ]
+}

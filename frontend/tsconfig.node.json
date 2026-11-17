@@ -1,0 +1,22 @@
+{
+  // Type-checking settings for files that run in Node, not in the browser
+  // (vite.config.ts, playwright.config.ts, the scripts/ folder and the end-to-end tests in e2e/).
+  "compilerOptions": {
+    "target": "ES2023",
+    "lib": ["ES2023", "DOM", "DOM.Iterable"], // DOM: code the end-to-end checks run inside the page
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "types": ["node"],
+    "noEmit": true,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true,
+
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": ["vite.config.ts", "playwright.config.ts", "scripts/**/*.ts", "e2e/**/*.ts"]
+}

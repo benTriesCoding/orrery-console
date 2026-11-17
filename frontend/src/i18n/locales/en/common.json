@@ -1,0 +1,13 @@
+{
+  "action": {
+    "retry": "Retry"
+  },
+  "state": {
+    "loading": "Loading…",
+    "empty": "No data",
+    "error": "The data could not be loaded."
+  },
+  "table": {
+    "total": "{count, plural, one {# item} other {# items}}"
+  }
+}

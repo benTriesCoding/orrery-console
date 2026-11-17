@@ -1,0 +1,112 @@
+{
+  "stops": {
+    "field": {
+      "code": "정류장 ID",
+      "callType": "호출 유형",
+      "category": "구분",
+      "status": "상태",
+      "name": "정류장명",
+      "details": "상세",
+      "nameIn": "이름 ({language})",
+      "directionIn": "방면 ({language})",
+      "area": "서비스 권역",
+      "lat": "위도",
+      "lng": "경도"
+    },
+    "callType": {
+      "on_demand": "호출",
+      "reservation": "예약",
+      "both": "호출·예약"
+    },
+    "category": {
+      "existing": "기존",
+      "new": "신규",
+      "temporary": "임시"
+    },
+    "status": {
+      "permanent": "상시",
+      "temporary": "임시",
+      "inactive": "운영 중지"
+    },
+    "mapLabel": "목록의 정류장 지도",
+    "onMap": "{count, plural, other {목록의 정류장 #곳이 지도에 표시됩니다.}}",
+    "legend": "범례",
+    "add": "정류장 추가",
+    "placeHint": "새 정류장을 둘 곳을 지도에서 클릭하세요.",
+    "newTitle": "새 정류장",
+    "title": "정류장 {code}: {name}",
+    "changed": "최종 수정 {time}",
+    "edit": "수정",
+    "view": "보기",
+    "editFor": "정류장 {code} 수정",
+    "viewFor": "정류장 {code} 보기",
+    "directionHint": "선택 사항, 예: 역 방면",
+    "noArea": "없음",
+    "moveHint": "목록에서 정류장을 선택한 뒤 지도에서 표시를 끌어 옮길 수도 있습니다.",
+    "dragHint": "정류장을 선택하면 표시를 끌어 새 위치로 옮길 수 있습니다.",
+    "moveTitle": "정류장 {code}을(를) 이곳으로 옮길까요?",
+    "moveText": "{name}을(를) 놓은 위치로 옮깁니다. 새 호출부터 새 위치를 사용합니다.",
+    "moveOk": "옮기기",
+    "moved": "정류장 {code}을(를) 옮겼습니다."
+  },
+  "areas": {
+    "legend": "범례",
+    "field": {
+      "region": "지역",
+      "name": "이름",
+      "nameIn": "이름 ({language})",
+      "kind": "유형",
+      "description": "설명",
+      "polygon": "폴리곤",
+      "visible": "지도에 표시",
+      "registered": "등록일"
+    },
+    "kind": {
+      "boundary": "서비스 경계",
+      "green_zone": "그린존",
+      "restricted": "제한 구역",
+      "other": "기타"
+    },
+    "title": "서비스 권역: {name}",
+    "registered": "등록 {time}",
+    "changed": "최종 수정 {time}",
+    "visibleHint": "켜면 실시간 지도와 이 페이지의 지도에 권역을 표시합니다.",
+    "copy": "GeoJSON 복사",
+    "copyFor": "{name}의 GeoJSON 복사",
+    "copied": "{name}의 GeoJSON을 클립보드에 복사했습니다.",
+    "copyFailed": "GeoJSON을 복사하지 못했습니다. 클립보드 접근을 허용한 뒤 다시 시도하세요.",
+    "visibleFor": "{name}을(를) 지도에 표시",
+    "shown": "{name}을(를) 지도에 표시합니다.",
+    "hidden": "{name}을(를) 더 이상 지도에 표시하지 않습니다.",
+    "mapLabel": "체크한 서비스 권역 지도",
+    "onMap": "{shown, plural, =0 {목록의 권역 {count}개 중 체크한 권역이 없어 지도에 표시된 권역이 없습니다.} other {목록의 권역 {count}개 중 체크한 #개를 지도에 표시합니다.}}",
+    "register": "권역 등록",
+    "newTitle": "새 서비스 권역",
+    "importGeoJson": "GeoJSON 가져오기",
+    "exportGeoJson": "GeoJSON 내보내기",
+    "shape": {
+      "corners": "{count, plural, =0 {아직 꼭짓점이 없습니다} other {꼭짓점 #개}}",
+      "undo": "실행 취소",
+      "clear": "지우기",
+      "mapLabel": "권역을 그리는 지도",
+      "corner": "꼭짓점 {n}",
+      "midpoint": "꼭짓점 {n} 다음에 꼭짓점 추가",
+      "hint": "지도를 클릭해 꼭짓점을 추가합니다. 꼭짓점을 끌어 옮기고, 둥근 핸들을 클릭하거나 끌어 그 자리에 꼭짓점을 추가합니다. 꼭짓점을 오른쪽 클릭하거나 Tab으로 선택한 뒤 Delete를 누르면 삭제됩니다.",
+      "notEditable": "여러 부분이나 구멍이 있는 권역이라 여기서 그릴 수 없습니다. 모양을 바꾸려면 GeoJSON 파일을 가져오세요."
+    },
+    "import": {
+      "title": "서비스 권역 가져오기",
+      "intro": "GeoJSON 파일을 고르세요 (최대 2MB, 권역 100개). 이 지역에 이미 있는 id의 권역은 수정되므로 내보낸 파일을 고쳐서 다시 가져올 수 있고, 나머지는 새로 추가됩니다. 가져오기를 누르기 전에는 아무것도 바뀌지 않습니다.",
+      "choose": "파일 선택",
+      "invalid": "이 파일은 가져올 수 없습니다:",
+      "problem": "권역 {n} – {field}: {message}",
+      "ready": "가져올 준비가 되었습니다: 새 권역 {created}개, 수정 {updated}개.",
+      "action": "처리",
+      "create": "추가",
+      "update": "수정",
+      "mapLabel": "파일에 있는 권역 지도",
+      "submit": "가져오기",
+      "done": "가져왔습니다: 새 권역 {created}개, 수정 {updated}개."
+    }
+  }
+}

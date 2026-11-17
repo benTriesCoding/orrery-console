@@ -1,0 +1,123 @@
+{
+  "changes": {
+    "field": {
+      "type": "변경 유형",
+      "fileName": "파일 이름",
+      "applyAt": "적용 시각",
+      "reason": "사유",
+      "registered": "등록일시",
+      "registeredBy": "등록자",
+      "status": "상태",
+      "appliedAt": "적용 일시",
+      "contents": "내용",
+      "operator": "운수사",
+      "file": "파일"
+    },
+    "type": {
+      "schedule": "운행 스케줄",
+      "service_areas": "서비스 권역",
+      "stops": "정류장",
+      "operating_rules": "운영 규칙"
+    },
+    "stage": {
+      "scheduled": "예약됨",
+      "applied": "적용됨"
+    },
+    "status": {
+      "scheduled": "예약됨",
+      "applied": "적용됨",
+      "failed": "실패"
+    },
+    "summary": {
+      "schedule": "{operator}: 호차 {vehicles}대, 블록 {blocks}개",
+      "service_areas": "새 권역 {created}개, 수정 {updated}개"
+    },
+    "failure": {
+      "unknown_vehicle": "파일의 차량 중 더 이상 해당 운수사 소속이 아닌 차량이 있습니다.",
+      "not_found": "변경이 가리키는 대상이 더 이상 없습니다.",
+      "error": "변경을 적용하지 못했습니다. 서버 로그를 확인하세요.",
+      "other": "변경을 적용하지 못했습니다 ({code})."
+    },
+    "register": "변경 등록",
+    "registerTitle": "예약 변경 등록",
+    "title": "예약 변경: {file}",
+    "intro": "무엇을 바꾸는 파일인지와 파일을 고르세요. 파일을 검사해 아래에 보여 줍니다. 정한 시각 전에는 아무것도 바뀌지 않습니다.",
+    "typeHint": {
+      "schedule": "운수사의 주간 운행 스케줄. 운행 > 운행 스케줄의 .xlsx 템플릿을 사용합니다.",
+      "service_areas": "서비스 권역 GeoJSON 파일. 지도 > 권역 설정에서 내보낸 형식입니다."
+    },
+    "choose": "파일 선택",
+    "invalid": "이 파일은 사용할 수 없습니다:",
+    "checkedSchedule": "파일에 문제가 없습니다: 호차 {vehicles}대, 블록 {blocks}개.",
+    "checkedAreas": "파일에 문제가 없습니다: 새 권역 {created}개, 수정 {updated}개.",
+    "applyHint": "이 시각에 변경이 적용됩니다 (몇 초 이내).",
+    "submit": "변경 예약",
+    "scheduled": "변경은 {time}에 적용됩니다.",
+    "delete": "삭제",
+    "deleteTitle": "이 예약 변경을 삭제할까요?",
+    "deleteText": "적용되지 않으며, 되돌릴 수 없습니다.",
+    "deleted": "예약 변경을 삭제했습니다.",
+    "bulkDeleteTitle": "예약 변경 {count}건을 삭제할까요?",
+    "bulkDeleted": "예약 변경 {count}건을 삭제했습니다.",
+    "historyNote": "적용되었거나 실패한 변경은 이력으로 남으며 삭제할 수 없습니다.",
+    "checkFor": "변경 {file} 선택"
+  },
+  "suspensions": {
+    "field": {
+      "title": "제목",
+      "scopeType": "적용 범위",
+      "inactiveType": "중지 서비스",
+      "period": "기간",
+      "time": "시간대",
+      "weekdays": "요일",
+      "registered": "등록",
+      "status": "상태",
+      "dateFrom": "시작일",
+      "dateTo": "종료일",
+      "timeFrom": "시작 (HH:MM)",
+      "timeTo": "종료 (HH:MM)"
+    },
+    "scope": {
+      "region": "지역 전체",
+      "service_area": "서비스 구역",
+      "stop": "정류장",
+      "vehicle": "차량"
+    },
+    "targets": {
+      "service_area": "중지할 서비스 구역",
+      "stop": "중지할 정류장",
+      "vehicle": "중지할 차량"
+    },
+    "inactive": {
+      "all_service": "전체 서비스",
+      "on_demand": "실시간 호출",
+      "reservation": "예약"
+    },
+    "status": {
+      "planned": "예정",
+      "active": "진행 중",
+      "ended": "종료"
+    },
+    "weekday": {
+      "0": "월",
+      "1": "화",
+      "2": "수",
+      "3": "목",
+      "4": "금",
+      "5": "토",
+      "6": "일"
+    },
+    "allDay": "하루 종일",
+    "everyDay": "매일",
+    "wholeRegion": "지역 전체",
+    "register": "운행 중지 등록",
+    "newTitle": "운행 중지 등록",
+    "editTitle": "운행 중지 수정: {title}",
+    "viewTitle": "운행 중지: {title}",
+    "inactiveHint": "중지된 정류장에서는 이 종류의 새 호출이 출발하거나 도착하지 않으며, 중지된 차량은 새 호출을 받지 않습니다. 이미 접수된 호출은 계속됩니다.",
+    "weekdaysHint": "선택하지 않으면 기간 중 매일 적용됩니다.",
+    "timeHint": "하루 종일이면 두 시간을 모두 비워 두세요. 자정 이후 시간은 운행표와 같이 전날에 속합니다(25:00은 다음 날 01:00).",
+    "endedHint": "종료된 운행 중지입니다. 이력으로 보관되며 변경할 수 없습니다.",
+    "registeredLine": "{time}에 {name}님이 등록했습니다."
+  }
+}

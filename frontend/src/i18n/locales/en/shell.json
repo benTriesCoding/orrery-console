@@ -1,0 +1,81 @@
+{
+  "module": {
+    "home": "Home",
+    "operations": "Operations",
+    "fleet": "Fleet",
+    "appContent": "App content",
+    "map": "Map",
+    "customerCenter": "Customer center",
+    "accounts": "Accounts",
+    "passengers": "Passengers",
+    "statistics": "Statistics",
+    "administration": "Administration"
+  },
+  "page": {
+    "dashboard": "Live dashboard",
+    "schedule": "Schedule",
+    "tripHistoryMap": "Trip history (map)",
+    "tripHistory": "Trip history (list)",
+    "operatingRules": "Operating rules",
+    "operators": "Operators",
+    "vehicles": "Vehicles",
+    "drivers": "Drivers",
+    "homeContent": "Home content",
+    "popups": "Popups",
+    "notices": "Notices",
+    "appVersions": "App versions",
+    "faq": "FAQ",
+    "serviceAreas": "Service areas",
+    "stops": "Stops",
+    "calls": "Calls",
+    "inquiries": "Inquiries",
+    "adminAccounts": "Admin accounts",
+    "passengers": "Passengers",
+    "statistics": "Statistics",
+    "scheduledChanges": "Scheduled changes",
+    "serviceSuspensions": "Service suspensions"
+  },
+  "sidebar": {
+    "collapse": "Collapse sidebar",
+    "expand": "Expand sidebar",
+    "all": "All",
+    "favorites": "Favorites",
+    "view": "Sidebar view",
+    "noFavorites": "No favorites yet. Use the star next to a page title to add the page here."
+  },
+  "favorite": {
+    "add": "Add to favorites",
+    "remove": "Remove from favorites"
+  },
+  "header": {
+    "region": "Region",
+    "language": "Language",
+    "userMenu": "User menu",
+    "changePassword": "Change password",
+    "logout": "Log out",
+    "noRegion": "No region available"
+  },
+  "role": {
+    "admin": "Administrator",
+    "region": "Region official",
+    "operator": "Operator",
+    "counselor": "Counselor"
+  },
+  "language": {
+    "en": "English",
+    "ko": "한국어"
+  },
+  "placeholder": {
+    "title": "Coming soon",
+    "description": "This page is being built.",
+    "laterTitle": "Planned for a later release",
+    "laterDescription": "This page will be available in a later release."
+  },
+  "errorPage": {
+    "forbiddenTitle": "No access",
+    "forbiddenDescription": "Your account does not have permission to open this page.",
+    "notFoundTitle": "Page not found",
+    "notFoundDescription": "The address may be mistyped, or the page may have moved.",
+    "backHome": "Back to home"
+  }
+}

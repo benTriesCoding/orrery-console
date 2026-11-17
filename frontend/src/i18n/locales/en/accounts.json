@@ -1,0 +1,83 @@
+{
+  "field": {
+    "username": "Username",
+    "password": "Temporary password",
+    "passwordConfirm": "Repeat the password",
+    "displayName": "Name",
+    "role": "Role",
+    "affiliation": "Affiliation",
+    "operator": "Operator",
+    "region": "Region",
+    "regions": "Regions",
+    "language": "Language",
+    "status": "Status",
+    "registeredAt": "Registered",
+    "permissions": "Permissions"
+  },
+  "status": {
+    "active": "Active",
+    "inactive": "Inactive",
+    "locked": "Locked",
+    "mustChange": "Must change password"
+  },
+  "allRegions": "All regions",
+  "newTitle": "Register account",
+  "title": "Account {name}",
+  "usernameHint": "3-40 characters: lowercase letters, digits, dot, underscore or hyphen. It cannot be changed later.",
+  "passwordHint": "At least 10 characters. Give it to the user in person: they must change it when they first sign in.",
+  "passwordMismatch": "The two passwords are not the same.",
+  "ownAccountHint": "You cannot change your own role. Change your own password in the user menu.",
+  "action": {
+    "resetPassword": "Reset password",
+    "deactivate": "Deactivate",
+    "activate": "Activate"
+  },
+  "deactivateTitle": "Deactivate {name}?",
+  "deactivateText": "The account can no longer sign in, and its open sessions end at once. Its history stays.",
+  "statusChanged": "{name}: {status}",
+  "reset": {
+    "title": "Reset the password of {name}",
+    "text": "The account gets a temporary password that must be changed at the next sign-in. Its open sessions end, and a lock after failed sign-ins is lifted.",
+    "done": "Password reset. {name} must change it at the next sign-in."
+  },
+  "permissions": {
+    "title": "Permissions of {name}",
+    "intro": "Role: {role}. A ticked box is something this account may do; a dash means the module has no such action. Every other action needs View. A row that differs from the role's defaults is marked Custom. Changes apply from the account's next request.",
+    "own": "You cannot change your own permissions.",
+    "edit": "Edit permissions",
+    "view": "View permissions",
+    "openLabel": "Permissions of {name}",
+    "custom": "Custom",
+    "default": "Role default",
+    "resetRow": "Use role default",
+    "resetRowLabel": "Use the role default for {module}",
+    "resetAll": "Reset all to role defaults",
+    "saved": "Permissions of {name} saved",
+    "cell": "{module}: {action}",
+    "column": {
+      "module": "Module",
+      "setting": "Setting"
+    },
+    "module": {
+      "dashboard": "Live dashboard",
+      "operations": "Operations",
+      "fleet": "Fleet",
+      "app_content": "App content",
+      "map": "Map",
+      "customer_center": "Customer center",
+      "accounts": "Accounts",
+      "passengers": "Passengers",
+      "statistics": "Statistics",
+      "administration": "Administration",
+      "pii": "Personal data (full phone and email)"
+    },
+    "action": {
+      "view": "View",
+      "create": "Create",
+      "edit": "Edit",
+      "delete": "Delete",
+      "export": "Export",
+      "reveal": "Reveal"
+    }
+  }
+}

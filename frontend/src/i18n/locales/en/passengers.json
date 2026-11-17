@@ -1,0 +1,46 @@
+{
+  "field": {
+    "signedUpAt": "Signed up",
+    "publicId": "Passenger ID",
+    "nickname": "Nickname",
+    "minor": "Minor",
+    "signupType": "Sign-up type",
+    "email": "Email",
+    "phone": "Phone",
+    "status": "Status"
+  },
+  "signupType": {
+    "app_email": "App (email)",
+    "app_phone": "App (phone)",
+    "app_social": "App (social login)",
+    "staff_registered": "Registered by staff"
+  },
+  "minor": {
+    "yes": "Y",
+    "no": "N"
+  },
+  "status": {
+    "active": "Active",
+    "suspended": "Suspended",
+    "withdrawn": "Withdrawn"
+  },
+  "title": "Passenger {id}",
+  "contact": {
+    "reveal": "Show contact details",
+    "auditNote": "Showing contact details is recorded in the audit log.",
+    "shown": "Full contact details are shown. This was recorded in the audit log."
+  },
+  "calls": {
+    "title": "Call history",
+    "requestedAt": "Requested",
+    "bookingType": "Type",
+    "status": "Status",
+    "route": "Pickup → drop-off",
+    "vehicle": "Vehicle",
+    "empty": "No calls yet."
+  },
+  "inquiries": {
+    "title": "Inquiries",
+    "empty": "No inquiries yet."
+  }
+}

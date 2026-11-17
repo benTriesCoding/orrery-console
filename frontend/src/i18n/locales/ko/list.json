@@ -1,0 +1,43 @@
+{
+  "filter": {
+    "search": "검색",
+    "reset": "초기화",
+    "period": "기간",
+    "keyword": "검색어",
+    "keywordPlaceholder": "검색할 내용",
+    "searchIn": "검색 대상",
+    "any": "전체"
+  },
+  "preset": {
+    "today": "오늘",
+    "week": "1주일",
+    "month": "1개월",
+    "threeMonths": "3개월"
+  },
+  "toolbar": {
+    "export": "엑셀 다운로드",
+    "exported": "{file} 파일을 저장했습니다",
+    "register": "등록"
+  },
+  "tab": {
+    "all": "전체"
+  },
+  "table": {
+    "no": "번호",
+    "checkAll": "이 페이지의 모든 행 선택"
+  },
+  "form": {
+    "save": "저장",
+    "cancel": "취소",
+    "saved": "저장되었습니다",
+    "unsavedTitle": "변경 내용을 버릴까요?",
+    "unsavedText": "이 양식의 변경 내용이 저장되지 않았습니다.",
+    "discard": "버리기",
+    "keepEditing": "계속 편집"
+  },
+  "bulk": {
+    "checked": "{count, number}개 선택됨",
+    "clear": "선택 해제",
+    "label": "선택한 행에 대한 작업"
+  }
+}

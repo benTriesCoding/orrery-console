@@ -1,0 +1,505 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.34266, 36.38638] },
+      "properties": {
+        "code": "DJ1",
+        "name": { "ko": "과학단지 북문", "en": "Science Park North" },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.35138, 36.38577] },
+      "properties": {
+        "code": "DJ2",
+        "name": { "ko": "솔언덕아파트", "en": "Pine Hill Apartments" },
+        "call_type": "reservation",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.36008, 36.38681] },
+      "properties": {
+        "code": "DJ3",
+        "name": { "ko": "북문도서관", "en": "Northgate Library" },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.33206, 36.37658] },
+      "properties": {
+        "code": "DJ4",
+        "name": { "ko": "단풍길", "en": "Maple Row" },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.33722, 36.38499] },
+      "properties": {
+        "code": "DJ5",
+        "name": { "ko": "연구단지 동문", "en": "Research Campus East" },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary",
+        "direction_label": { "ko": "남문 방면", "en": "towards South Gate" }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.33835, 36.37632] },
+      "properties": {
+        "code": "DJ6",
+        "name": { "ko": "버들내다리", "en": "Willow Stream Bridge" },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.33966, 36.38076] },
+      "properties": {
+        "code": "DJ7",
+        "name": { "ko": "해오름초등학교", "en": "Sunrise Elementary School" },
+        "call_type": "both",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.34532, 36.38127] },
+      "properties": {
+        "code": "DJ8",
+        "name": { "ko": "보건지소", "en": "Community Health Center" },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.34627, 36.37501] },
+      "properties": {
+        "code": "DJ9",
+        "name": { "ko": "옛방앗간광장", "en": "Old Mill Square" },
+        "call_type": "on_demand",
+        "category": "new",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.35284, 36.37933] },
+      "properties": {
+        "code": "DJ10",
+        "name": { "ko": "대숲공원", "en": "Bamboo Grove Park" },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary",
+        "direction_label": { "ko": "남문 방면", "en": "towards South Gate" }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.35886, 36.38254] },
+      "properties": {
+        "code": "DJ11",
+        "name": { "ko": "강변운동장", "en": "Riverside Sports Field" },
+        "call_type": "reservation",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.36018, 36.37613] },
+      "properties": {
+        "code": "DJ12",
+        "name": { "ko": "한빛차고지", "en": "Hanbit Depot" },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.36591, 36.38252] },
+      "properties": {
+        "code": "DJ13",
+        "name": { "ko": "향나무마을", "en": "Cedar Court" },
+        "call_type": "both",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.36712, 36.37508] },
+      "properties": {
+        "code": "DJ14",
+        "name": { "ko": "아침시장", "en": "Morning Market" },
+        "call_type": "on_demand",
+        "category": "temporary",
+        "status": "temporary",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.37154, 36.38462] },
+      "properties": {
+        "code": "DJ15",
+        "name": { "ko": "호수전망광장", "en": "Lakeview Plaza" },
+        "call_type": "reservation",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary",
+        "direction_label": { "ko": "남문 방면", "en": "towards South Gate" }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.37278, 36.37985] },
+      "properties": {
+        "code": "DJ16",
+        "name": { "ko": "초록길의원", "en": "Green Lane Clinic" },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.33093, 36.37144] },
+      "properties": {
+        "code": "DJ17",
+        "name": { "ko": "새싹유치원", "en": "Seedling Kindergarten" },
+        "call_type": "on_demand",
+        "category": "new",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.33444, 36.36814] },
+      "properties": {
+        "code": "DJ18",
+        "name": { "ko": "혁신허브", "en": "Innovation Hub" },
+        "call_type": "both",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.33993, 36.36739] },
+      "properties": {
+        "code": "DJ19",
+        "name": { "ko": "별빛아파트 1문", "en": "Starlight Apartments Gate 1" },
+        "call_type": "both",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.34411, 36.37028] },
+      "properties": {
+        "code": "DJ20",
+        "name": { "ko": "별빛아파트 2문", "en": "Starlight Apartments Gate 2" },
+        "call_type": "both",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary",
+        "direction_label": {
+          "ko": "과학단지 방면",
+          "en": "towards Science Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.35353, 36.37081] },
+      "properties": {
+        "code": "DJ21",
+        "name": { "ko": "중앙복지관", "en": "Central Welfare Hall" },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.36095, 36.37003] },
+      "properties": {
+        "code": "DJ22",
+        "name": { "ko": "언덕길교회 앞", "en": "Hillside Church Road" },
+        "call_type": "both",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.36663, 36.36727] },
+      "properties": {
+        "code": "DJ23",
+        "name": { "ko": "과수원마을", "en": "Orchard Village" },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.37296, 36.36885] },
+      "properties": {
+        "code": "DJ24",
+        "name": { "ko": "주민센터 별관", "en": "Town Hall Annex" },
+        "call_type": "both",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.37622, 36.37355] },
+      "properties": {
+        "code": "DJ25",
+        "name": { "ko": "푸른연못", "en": "Blue Pond" },
+        "call_type": "reservation",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary",
+        "direction_label": { "ko": "남문 방면", "en": "towards South Gate" }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.33384, 36.36349] },
+      "properties": {
+        "code": "DJ26",
+        "name": { "ko": "등불거리", "en": "Lantern Street" },
+        "call_type": "on_demand",
+        "category": "new",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.33904, 36.35758] },
+      "properties": {
+        "code": "DJ27",
+        "name": { "ko": "곡물창고 모퉁이", "en": "Granary Corner" },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.34059, 36.36285] },
+      "properties": {
+        "code": "DJ28",
+        "name": { "ko": "경로당", "en": "Senior Center" },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.34618, 36.36309] },
+      "properties": {
+        "code": "DJ29",
+        "name": { "ko": "수목원 입구", "en": "Arboretum Entrance" },
+        "call_type": "both",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.3465, 36.35873] },
+      "properties": {
+        "code": "DJ30",
+        "name": { "ko": "들판아파트", "en": "Meadow Apartments" },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary",
+        "direction_label": {
+          "ko": "과학단지 방면",
+          "en": "towards Science Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.35215, 36.35844] },
+      "properties": {
+        "code": "DJ31",
+        "name": { "ko": "남쪽능선 등산로", "en": "South Ridge Trailhead" },
+        "call_type": "both",
+        "category": "existing",
+        "status": "inactive",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.35446, 36.36454] },
+      "properties": {
+        "code": "DJ32",
+        "name": { "ko": "테크밸리 3문", "en": "Tech Valley Gate 3" },
+        "call_type": "reservation",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.35754, 36.35886] },
+      "properties": {
+        "code": "DJ33",
+        "name": { "ko": "새벽빵집 거리", "en": "Dawn Bakery Street" },
+        "call_type": "on_demand",
+        "category": "new",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.36124, 36.36492] },
+      "properties": {
+        "code": "DJ34",
+        "name": { "ko": "굽이내중학교", "en": "Riverbend Middle School" },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.36511, 36.35628] },
+      "properties": {
+        "code": "DJ35",
+        "name": { "ko": "어울림홀", "en": "Harmony Hall" },
+        "call_type": "reservation",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary",
+        "direction_label": {
+          "ko": "과학단지 방면",
+          "en": "towards Science Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.36685, 36.3609] },
+      "properties": {
+        "code": "DJ36",
+        "name": { "ko": "버들아파트", "en": "Willow Apartments" },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.37379, 36.35986] },
+      "properties": {
+        "code": "DJ37",
+        "name": { "ko": "문화센터", "en": "Cultural Center" },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.37548, 36.36405] },
+      "properties": {
+        "code": "DJ38",
+        "name": { "ko": "돌다리", "en": "Stone Bridge" },
+        "call_type": "both",
+        "category": "temporary",
+        "status": "temporary",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.34984, 36.35396] },
+      "properties": {
+        "code": "DJ39",
+        "name": { "ko": "들녘테라스", "en": "Fieldview Terrace" },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [127.35763, 36.35307] },
+      "properties": {
+        "code": "DJ40",
+        "name": { "ko": "남문 정류장", "en": "South Gate Terminal" },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary",
+        "direction_label": {
+          "ko": "과학단지 방면",
+          "en": "towards Science Park"
+        }
+      }
+    }
+  ]
+}

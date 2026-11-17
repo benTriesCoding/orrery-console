@@ -1,0 +1,19 @@
+{
+  "calls_per_day": { "weekday": 300, "saturday": 210, "sunday": 160 },
+  "personas": {
+    "commuter": 0.35,
+    "student": 0.15,
+    "senior": 0.2,
+    "shift_worker": 0.1,
+    "shopper": 0.2
+  },
+  "places": {
+    "home": ["LV7", "LV8", "LV15", "LV17", "LV19", "LV20", "LV24", "LV25", "LV29", "LV32", "LV36", "LV37"],
+    "work": ["LV3", "LV22", "LV34", "LV35"],
+    "school": ["LV2", "LV6", "LV18", "LV30"],
+    "clinic": ["LV9", "LV10", "LV22"],
+    "market": ["LV4", "LV11", "LV12", "LV23", "LV40"],
+    "leisure": ["LV5", "LV14", "LV26", "LV27", "LV31", "LV38", "LV39"],
+    "transit": ["LV1", "LV33"]
+  }
+}

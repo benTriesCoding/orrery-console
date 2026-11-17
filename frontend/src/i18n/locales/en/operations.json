@@ -1,0 +1,157 @@
+{
+  "trip": {
+    "field": {
+      "vehicle": "Vehicle",
+      "date": "Date",
+      "operator": "Operator",
+      "driver": "Driver",
+      "time": "Time",
+      "distance": "Distance",
+      "fromStop": "From stop",
+      "toStop": "To stop",
+      "route": "Route",
+      "passengers": "Passenger IDs"
+    },
+    "search": {
+      "stop": "Stop name",
+      "passenger": "Passenger ID",
+      "driver": "Driver"
+    },
+    "routeOpen": "Show on the map"
+  },
+  "replay": {
+    "field": {
+      "date": "Date",
+      "startTime": "From",
+      "window": "Window",
+      "operator": "Operator",
+      "vehicle": "Vehicle"
+    },
+    "minutes": "{count, plural, one {# minute} other {# minutes}}",
+    "show": "Show",
+    "chooseVehicle": "Choose a vehicle and a time window, then select Show.",
+    "empty": "{vehicle} has no trips or stop events in this window.",
+    "mapLabel": "Trip map",
+    "summary": {
+      "title": "Summary",
+      "vehicle": "Vehicle",
+      "window": "Window",
+      "drivers": "Drivers",
+      "distance": "Distance",
+      "trips": "Trips"
+    },
+    "windowText": "{date}, {from}–{to}",
+    "timeline": {
+      "title": "Timeline",
+      "toward": "to {stop}"
+    },
+    "playback": {
+      "play": "Play",
+      "pause": "Pause",
+      "speed": "Playback speed",
+      "speedValue": "{speed}×",
+      "position": "Playback position"
+    },
+    "type": {
+      "vehicle_arrived": "Arrived",
+      "passenger_boarded": "Boarded",
+      "passenger_alighted": "Alighted",
+      "vehicle_departed": "Departed"
+    }
+  },
+  "schedule": {
+    "field": {
+      "operator": "Operator",
+      "version": "Version",
+      "view": "View"
+    },
+    "view": {
+      "chart": "Chart",
+      "table": "Table"
+    },
+    "current": "in effect today",
+    "header": {
+      "effectiveFrom": "Effective from",
+      "sourceFile": "Source file",
+      "registeredAt": "Registered",
+      "status": "Status"
+    },
+    "status": {
+      "draft": "Draft",
+      "active": "Active",
+      "superseded": "Superseded"
+    },
+    "kind": {
+      "prep_wrapup": "Preparation and wrap-up",
+      "in_service": "In service",
+      "break": "Break",
+      "reserved_service": "Reserved service",
+      "route_reservation": "Route reservation",
+      "fixed_route": "Fixed route"
+    },
+    "column": {
+      "vehicle": "Vehicle",
+      "start": "Start",
+      "end": "End",
+      "kind": "Kind"
+    },
+    "chartLabel": "Schedule for {day}",
+    "noService": "No service",
+    "nextDay": "{time} (+1 day)",
+    "block": "{kind}, {start}–{end}",
+    "legend": "Legend",
+    "noFile": "None",
+    "noSchedule": "This operator has no schedule yet.",
+    "noOperator": "There is no operator in this region yet."
+  },
+  "rules": {
+    "title": "Operating rules: {name}",
+    "note": "Rules per operator. A change applies to new calls and to calls still waiting for a vehicle; calls already assigned keep their limits.",
+    "default": "Default (not saved yet)",
+    "seeded": "demo data",
+    "field": {
+      "operator": "Operator",
+      "max_wait_min": "Max wait",
+      "max_detour_pct": "Max detour",
+      "notice_min": "Arrival notice time",
+      "notice_distance": "Arrival notice distance",
+      "lastModified": "Last modified"
+    },
+    "hint": {
+      "max_wait_min": "Longest time a rider waits for a vehicle, {min}–{max} minutes.",
+      "max_detour_pct": "Longest extra ride compared with the direct trip, {min}–{max} %.",
+      "notice_min": "Tell the rider this long before the vehicle arrives, {min}–{max} minutes.",
+      "notice_distance": "Or when the vehicle is this close to the pickup ({min, number}–{max, number})."
+    },
+    "unit": {
+      "minutes": "min",
+      "metres": "m",
+      "feet": "ft"
+    },
+    "withUnit": "{label} ({unit})"
+  },
+  "upload": {
+    "button": "Upload schedule",
+    "title": "Upload a schedule for {operator}",
+    "fileStep": "1. The schedule file",
+    "intro": "Download the template (it holds the schedule in effect today), change it in Excel and choose it here. It is checked and shown below; nothing changes until the time you choose.",
+    "template": "Download template",
+    "choose": "Choose file",
+    "invalid": "The file cannot be used:",
+    "problem": "Row {row} – {column}: {message}",
+    "column": {
+      "vehicle": "Vehicle",
+      "weekday": "Weekday",
+      "start": "Start",
+      "end": "End",
+      "kind": "Kind"
+    },
+    "checked": "The file is fine: {blocks, plural, one {# block} other {# blocks}} for {vehicles, plural, one {# vehicle} other {# vehicles}}.",
+    "whenStep": "2. When it applies",
+    "applyAt": "Apply at ({zone})",
+    "applyHint": "The schedule takes effect at this time, from that day on, and the vehicles follow it at once.",
+    "reason": "Reason",
+    "submit": "Schedule the change",
+    "scheduled": "The new schedule applies at {time}. You can follow it under Administration > Scheduled changes."
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "module": {
+    "home": "홈",
+    "operations": "운행",
+    "fleet": "운수·차량",
+    "appContent": "앱 콘텐츠",
+    "map": "지도",
+    "customerCenter": "고객센터",
+    "accounts": "계정",
+    "passengers": "승객",
+    "statistics": "통계",
+    "administration": "운영"
+  },
+  "page": {
+    "dashboard": "실시간 관제",
+    "schedule": "운행 스케줄",
+    "tripHistoryMap": "운행 내역(지도)",
+    "tripHistory": "운행 내역(목록)",
+    "operatingRules": "운행 기준 설정",
+    "operators": "운수사 등록",
+    "vehicles": "차량 관리",
+    "drivers": "기사 관리",
+    "homeContent": "메인 관리",
+    "popups": "팝업 관리",
+    "notices": "공지 관리",
+    "appVersions": "버전 관리",
+    "faq": "FAQ 관리",
+    "serviceAreas": "권역 설정",
+    "stops": "정류장 관리",
+    "calls": "배차 등록",
+    "inquiries": "고객 문의 응대",
+    "adminAccounts": "계정 관리",
+    "passengers": "승객 관리",
+    "statistics": "통계 관리",
+    "scheduledChanges": "운행 정보 관리",
+    "serviceSuspensions": "운행 상태 관리"
+  },
+  "sidebar": {
+    "collapse": "사이드바 접기",
+    "expand": "사이드바 펼치기",
+    "all": "전체",
+    "favorites": "즐겨찾기",
+    "view": "메뉴 보기",
+    "noFavorites": "즐겨찾기가 없습니다. 페이지 제목 옆의 별을 눌러 이곳에 추가하세요."
+  },
+  "favorite": {
+    "add": "즐겨찾기에 추가",
+    "remove": "즐겨찾기에서 삭제"
+  },
+  "header": {
+    "region": "지역",
+    "language": "언어",
+    "userMenu": "사용자 메뉴",
+    "changePassword": "비밀번호 변경",
+    "logout": "로그아웃",
+    "noRegion": "사용 가능한 지역 없음"
+  },
+  "role": {
+    "admin": "관리자",
+    "region": "지역 담당자",
+    "operator": "운수사",
+    "counselor": "상담원"
+  },
+  "language": {
+    "en": "English",
+    "ko": "한국어"
+  },
+  "placeholder": {
+    "title": "준비 중입니다",
+    "description": "이 페이지는 현재 개발 중입니다.",
+    "laterTitle": "추후 제공 예정",
+    "laterDescription": "이 페이지는 다음 릴리스에서 제공됩니다."
+  },
+  "errorPage": {
+    "forbiddenTitle": "접근 권한 없음",
+    "forbiddenDescription": "이 계정에는 이 페이지를 열 권한이 없습니다.",
+    "notFoundTitle": "페이지를 찾을 수 없음",
+    "notFoundDescription": "주소가 잘못되었거나 페이지가 이동되었을 수 있습니다.",
+    "backHome": "홈으로"
+  }
+}

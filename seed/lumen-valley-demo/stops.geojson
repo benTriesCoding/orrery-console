@@ -1,0 +1,685 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.39675, 38.4389]
+      },
+      "properties": {
+        "code": "LV1",
+        "name": {
+          "en": "Valley Transit Center"
+        },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.41005, 38.43463]
+      },
+      "properties": {
+        "code": "LV2",
+        "name": {
+          "en": "Lumen Valley Library"
+        },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.40345, 38.43256]
+      },
+      "properties": {
+        "code": "LV3",
+        "name": {
+          "en": "Civic Center"
+        },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.39122, 38.43284]
+      },
+      "properties": {
+        "code": "LV4",
+        "name": {
+          "en": "Town Square"
+        },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.38348, 38.43425]
+      },
+      "properties": {
+        "code": "LV5",
+        "name": {
+          "en": "Cedar Park"
+        },
+        "call_type": "both",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.41905, 38.42931]
+      },
+      "properties": {
+        "code": "LV6",
+        "name": {
+          "en": "Oak Grove School"
+        },
+        "call_type": "both",
+        "category": "new",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.39641, 38.4296]
+      },
+      "properties": {
+        "code": "LV7",
+        "name": {
+          "en": "Maple Ave & 3rd St"
+        },
+        "call_type": "both",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.39018, 38.4286]
+      },
+      "properties": {
+        "code": "LV8",
+        "name": {
+          "en": "Willow Creek Apartments"
+        },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.38396, 38.42822]
+      },
+      "properties": {
+        "code": "LV9",
+        "name": {
+          "en": "Sunrise Senior Center"
+        },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.37937, 38.42926]
+      },
+      "properties": {
+        "code": "LV10",
+        "name": {
+          "en": "Community Clinic"
+        },
+        "call_type": "on_demand",
+        "category": "new",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.41707, 38.4225]
+      },
+      "properties": {
+        "code": "LV11",
+        "name": {
+          "en": "Harvest Market"
+        },
+        "call_type": "reservation",
+        "category": "new",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.40989, 38.42358]
+      },
+      "properties": {
+        "code": "LV12",
+        "name": {
+          "en": "Riverbend Plaza"
+        },
+        "call_type": "reservation",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.40436, 38.42446]
+      },
+      "properties": {
+        "code": "LV13",
+        "name": {
+          "en": "Elm St & 5th Ave"
+        },
+        "call_type": "reservation",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.39776, 38.42242]
+      },
+      "properties": {
+        "code": "LV14",
+        "name": {
+          "en": "Meadowlark Park"
+        },
+        "call_type": "both",
+        "category": "new",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.39239, 38.42413]
+      },
+      "properties": {
+        "code": "LV15",
+        "name": {
+          "en": "Lakeside Village"
+        },
+        "call_type": "reservation",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.38292, 38.42298]
+      },
+      "properties": {
+        "code": "LV16",
+        "name": {
+          "en": "Fire Station 2"
+        },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "inactive",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.37876, 38.42261]
+      },
+      "properties": {
+        "code": "LV17",
+        "name": {
+          "en": "Aspen Court"
+        },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.42249, 38.41677]
+      },
+      "properties": {
+        "code": "LV18",
+        "name": {
+          "en": "Pioneer High School"
+        },
+        "call_type": "both",
+        "category": "temporary",
+        "status": "temporary",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.41761, 38.41898]
+      },
+      "properties": {
+        "code": "LV19",
+        "name": {
+          "en": "Granary Row"
+        },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.4109, 38.41753]
+      },
+      "properties": {
+        "code": "LV20",
+        "name": {
+          "en": "Orchard Lane"
+        },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.40321, 38.41856]
+      },
+      "properties": {
+        "code": "LV21",
+        "name": {
+          "en": "Sycamore Commons"
+        },
+        "call_type": "reservation",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.39931, 38.41812]
+      },
+      "properties": {
+        "code": "LV22",
+        "name": {
+          "en": "Valley Medical Offices"
+        },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.39273, 38.41851]
+      },
+      "properties": {
+        "code": "LV23",
+        "name": {
+          "en": "Northgate Shopping Center"
+        },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.38288, 38.41777]
+      },
+      "properties": {
+        "code": "LV24",
+        "name": {
+          "en": "Juniper Way"
+        },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.37845, 38.41738]
+      },
+      "properties": {
+        "code": "LV25",
+        "name": {
+          "en": "Birch St & 8th Ave"
+        },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.42243, 38.41172]
+      },
+      "properties": {
+        "code": "LV26",
+        "name": {
+          "en": "Heritage Museum"
+        },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.41632, 38.41115]
+      },
+      "properties": {
+        "code": "LV27",
+        "name": {
+          "en": "Poplar Fields"
+        },
+        "call_type": "both",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.41087, 38.41184]
+      },
+      "properties": {
+        "code": "LV28",
+        "name": {
+          "en": "Hilltop Church"
+        },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.40576, 38.41165]
+      },
+      "properties": {
+        "code": "LV29",
+        "name": {
+          "en": "Garden Terrace"
+        },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.39818, 38.41325]
+      },
+      "properties": {
+        "code": "LV30",
+        "name": {
+          "en": "Bluebird Elementary"
+        },
+        "call_type": "both",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.39009, 38.41178]
+      },
+      "properties": {
+        "code": "LV31",
+        "name": {
+          "en": "Southpark Gym"
+        },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.3842, 38.41316]
+      },
+      "properties": {
+        "code": "LV32",
+        "name": {
+          "en": "Larkspur Apartments"
+        },
+        "call_type": "both",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.37895, 38.41248]
+      },
+      "properties": {
+        "code": "LV33",
+        "name": {
+          "en": "Railway Depot Park"
+        },
+        "call_type": "on_demand",
+        "category": "temporary",
+        "status": "temporary",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.41728, 38.40698]
+      },
+      "properties": {
+        "code": "LV34",
+        "name": {
+          "en": "Main St & 1st Ave"
+        },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.41014, 38.40813]
+      },
+      "properties": {
+        "code": "LV35",
+        "name": {
+          "en": "Westfield Business Park"
+        },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.39709, 38.40598]
+      },
+      "properties": {
+        "code": "LV36",
+        "name": {
+          "en": "Clover Hill"
+        },
+        "call_type": "both",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.39069, 38.40561]
+      },
+      "properties": {
+        "code": "LV37",
+        "name": {
+          "en": "Prairie Rose Homes"
+        },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.38593, 38.40724]
+      },
+      "properties": {
+        "code": "LV38",
+        "name": {
+          "en": "East Valley Pool"
+        },
+        "call_type": "on_demand",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.40359, 38.40222]
+      },
+      "properties": {
+        "code": "LV39",
+        "name": {
+          "en": "Canyon View Trailhead"
+        },
+        "call_type": "both",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-121.39907, 38.40206]
+      },
+      "properties": {
+        "code": "LV40",
+        "name": {
+          "en": "Old Mill Square"
+        },
+        "call_type": "reservation",
+        "category": "existing",
+        "status": "permanent",
+        "service_area": "boundary"
+      }
+    }
+  ]
+}

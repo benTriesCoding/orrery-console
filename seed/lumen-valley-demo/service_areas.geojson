@@ -1,0 +1,58 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "boundary",
+        "name": {
+          "en": "Lumen Valley Demo service area"
+        },
+        "kind": "boundary",
+        "description": "Invented demo zone in California (about 17.9 km2).",
+        "visible_on_map": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-121.423, 38.4385],
+            [-121.4005, 38.442],
+            [-121.379, 38.437],
+            [-121.3745, 38.42],
+            [-121.3795, 38.403],
+            [-121.401, 38.3985],
+            [-121.4225, 38.4035],
+            [-121.4275, 38.4205],
+            [-121.423, 38.4385]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "green-zone",
+        "name": {
+          "en": "Town center green zone"
+        },
+        "kind": "green_zone",
+        "description": "Invented green zone inside the demo area (about 1.5 km2).",
+        "visible_on_map": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-121.406, 38.4245],
+            [-121.3955, 38.4258],
+            [-121.3912, 38.418],
+            [-121.3985, 38.4122],
+            [-121.4072, 38.4158],
+            [-121.406, 38.4245]
+          ]
+        ]
+      }
+    }
+  ]
+}

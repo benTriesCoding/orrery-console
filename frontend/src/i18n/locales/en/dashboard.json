@@ -1,0 +1,105 @@
+{
+  "map": {
+    "label": "Live map"
+  },
+  "connection": {
+    "live": "Live",
+    "connecting": "Connecting…",
+    "offline": "Offline",
+    "unavailable": "Unavailable",
+    "lost": "Live connection lost — reconnecting…",
+    "refused": "Live updates are not available for this region. Reload the page to try again."
+  },
+  "status": {
+    "in_service": "In service",
+    "idle": "Idle",
+    "returning": "Returning",
+    "on_break": "On break",
+    "offline": "Offline"
+  },
+  "stopType": {
+    "on_demand": "On-demand stop",
+    "reservation": "Reservation stop",
+    "both": "On-demand and reservation",
+    "inactive": "Inactive stop"
+  },
+  "legend": {
+    "title": "Legend",
+    "show": "Show legend",
+    "hide": "Hide legend",
+    "waiting": "Riders waiting",
+    "destination": "Riders getting off",
+    "route": "Planned route",
+    "suspended": "Paused by a suspension"
+  },
+  "riders": {
+    "waiting": "{count, plural, one {# rider waiting} other {# riders waiting}}",
+    "destination": "{count, plural, one {# rider getting off here} other {# riders getting off here}}"
+  },
+  "toolbar": {
+    "search": "Find a stop",
+    "noMatch": "No matching stop",
+    "layers": "Map layers",
+    "layer": {
+      "serviceAreas": "Service area",
+      "stops": "Stops",
+      "vehicles": "Vehicles",
+      "waiting": "Waiting riders",
+      "destinations": "Destinations",
+      "routes": "Routes"
+    },
+    "vehicles": "Vehicles shown",
+    "vehiclesCount": "{shown} of {total} vehicles",
+    "vehiclesNone": "No vehicles shown"
+  },
+  "vehicle": {
+    "plate": "Plate",
+    "driver": "Driver",
+    "status": "Status",
+    "onBoard": "On board",
+    "waiting": "Assigned waiting",
+    "nextStop": "Next stop",
+    "tripHistory": "Trip history"
+  },
+  "stats": {
+    "title": "Key stats",
+    "today": "Today",
+    "week": "This week",
+    "month": "This month",
+    "completed": "Calls completed",
+    "calls": "Calls",
+    "avgWait": "Average wait",
+    "distance": "Distance"
+  },
+  "realtime": {
+    "title": "Real-time",
+    "chip": {
+      "live": "Live",
+      "on_break": "On break",
+      "offline": "Offline"
+    },
+    "onBoard": "{count} on board",
+    "waiting": "{count} waiting",
+    "track": "Track",
+    "stop": "Stop",
+    "trackLabel": "Track {name} on the map",
+    "stopLabel": "Stop tracking {name}",
+    "empty": "No vehicles yet"
+  },
+  "events": {
+    "title": "Event log",
+    "empty": "No events yet",
+    "message": {
+      "call_created": "New {booking_type, select, reservation {reservation} other {call}} for {party_size, plural, one {# rider} other {# riders}}: {pickup_stop} → {dropoff_stop}",
+      "dispatch_assigned": "{replanned, select, yes {{vehicle} takes over after re-planning, pickup in about {wait}} other {{vehicle} assigned, pickup in about {wait}}}",
+      "vehicle_arrived": "{vehicle} arrived at {stop}",
+      "passenger_boarded": "{party_size, plural, one {# rider} other {# riders}} boarded {vehicle} at {stop}",
+      "passenger_alighted": "{party_size, plural, one {# rider} other {# riders}} got off {vehicle} at {stop}",
+      "vehicle_departed": "{vehicle} left {stop} for {next_stop}",
+      "call_cancelled": "{reason, select, quote_declined {Rider declined a pickup in about {wait}} reservation_full {Reservation refused: no room at that time} other {Call cancelled by {by, select, rider {the rider} staff {customer service} other {the system}}}}",
+      "no_show": "Rider did not show up at {stop}",
+      "vehicle_status_changed": "{vehicle}: {from} → {to}"
+    }
+  },
+  "suspended": "Suspended: {titles}"
+}

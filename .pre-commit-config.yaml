@@ -1,0 +1,67 @@
+# Checks that run on every `git commit` (NFR-MNT-01, NFR-CONF-01).
+# Install once from the repository root:   pre-commit install
+# Run everything by hand:                  pre-commit run --all-files
+#
+# All hooks are local and run the tools pinned in backend/requirements-dev.txt
+# (through scripts/backend_tool.py) or in frontend/package-lock.json (through
+# scripts/frontend_tool.py), so nothing is downloaded and versions match.
+
+repos:
+  - repo: local
+    hooks:
+      # ---------------------------------------------------------------- backend
+      - id: ruff-check
+        name: ruff lint (auto-fix)
+        entry: python scripts/backend_tool.py ruff check --fix --force-exclude
+        language: system
+        types: [python]
+        files: ^backend/
+
+      - id: ruff-format
+        name: ruff format
+        entry: python scripts/backend_tool.py ruff format --force-exclude
+        language: system
+        types: [python]
+        files: ^backend/
+
+      - id: mypy
+        name: mypy (strict on schemas/, providers/ and simulator/)
+        entry: python scripts/backend_tool.py mypy --config-file backend/pyproject.toml backend/app backend/simulator
+        language: system
+        pass_filenames: false
+        files: ^backend/((app|simulator)/.*\.py|pyproject\.toml)$
+
+      # --------------------------------------------------------------- frontend
+      - id: prettier
+        name: prettier (auto-format frontend)
+        entry: python scripts/frontend_tool.py exec prettier --write --ignore-unknown
+        language: system
+        types: [text]
+        files: ^frontend/
+
+      - id: eslint
+        name: eslint (frontend)
+        entry: python scripts/frontend_tool.py exec eslint --max-warnings 0 --no-warn-ignored
+        language: system
+        files: ^frontend/.*\.(ts|tsx|js|mjs|cjs)$
+
+      - id: tsc
+        name: typescript check (frontend)
+        entry: python scripts/frontend_tool.py run typecheck
+        language: system
+        pass_filenames: false
+        files: ^frontend/(.*\.(ts|tsx)|package\.json|tsconfig.*\.json)$
+
+      - id: i18n-keys
+        name: i18n key parity (frontend)
+        entry: python scripts/frontend_tool.py run i18n:check
+        language: system
+        pass_filenames: false
+        files: ^frontend/(src/i18n/|scripts/check-i18n-keys)
+
+      # ------------------------------------------------------------ everything
+      - id: denylist
+        name: deny-list check
+        entry: python scripts/check_denylist.py
+        language: system
+        types: [text]

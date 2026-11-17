@@ -1,0 +1,64 @@
+/* The rich-text editor's writing area (RichTextEditor). Colours come from the theme through
+   the custom properties RichTextEditor sets on .rich-text. */
+.rich-text .rich-text-content {
+  min-height: 200px;
+  max-height: 480px;
+  overflow-y: auto;
+  padding: 8px 11px;
+  outline: none;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+}
+
+.rich-text .rich-text-content > :first-child {
+  margin-top: 0;
+}
+
+.rich-text .rich-text-content p {
+  margin: 0 0 8px;
+}
+
+.rich-text .rich-text-content h2 {
+  margin: 16px 0 8px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.rich-text .rich-text-content h3 {
+  margin: 12px 0 6px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.rich-text .rich-text-content ul,
+.rich-text .rich-text-content ol {
+  margin: 0 0 8px;
+  padding-inline-start: 24px;
+}
+
+.rich-text .rich-text-content li p {
+  margin: 0;
+}
+
+.rich-text .rich-text-content blockquote {
+  margin: 0 0 8px;
+  padding-inline-start: 12px;
+  border-inline-start: 3px solid var(--rich-text-quote);
+  color: var(--rich-text-muted);
+}
+
+.rich-text .rich-text-content hr {
+  border: none;
+  border-top: 1px solid var(--rich-text-quote);
+  margin: 12px 0;
+}
+
+.rich-text .rich-text-content a {
+  color: var(--rich-text-link);
+  text-decoration: underline;
+}
+
+.rich-text .rich-text-content hr.ProseMirror-selectednode {
+  border-top-color: var(--rich-text-link);
+}

@@ -1,0 +1,43 @@
+{
+  "filter": {
+    "search": "Search",
+    "reset": "Reset",
+    "period": "Period",
+    "keyword": "Search for",
+    "keywordPlaceholder": "Text to search",
+    "searchIn": "Search in",
+    "any": "All"
+  },
+  "preset": {
+    "today": "Today",
+    "week": "1 week",
+    "month": "1 month",
+    "threeMonths": "3 months"
+  },
+  "toolbar": {
+    "export": "Export to Excel",
+    "exported": "Saved {file}",
+    "register": "Register"
+  },
+  "tab": {
+    "all": "All"
+  },
+  "table": {
+    "no": "No.",
+    "checkAll": "Check every row on this page"
+  },
+  "form": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "saved": "Saved",
+    "unsavedTitle": "Discard your changes?",
+    "unsavedText": "The changes in this form have not been saved.",
+    "discard": "Discard",
+    "keepEditing": "Keep editing"
+  },
+  "bulk": {
+    "checked": "{count, plural, one {# checked} other {# checked}}",
+    "clear": "Uncheck all",
+    "label": "Actions on the checked rows"
+  }
+}

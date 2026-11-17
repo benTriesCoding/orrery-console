@@ -1,0 +1,274 @@
+/* The rider-app preview (RiderPreview): a phone-sized screen drawn with plain shapes. It
+   shows where and how an item appears, not the real app's design, so its colours are fixed
+   (a light app screen) whatever the console's theme. */
+.rider-phone {
+  width: 280px;
+  height: 560px;
+  margin: 0 auto;
+  padding: 10px;
+  border-radius: 36px;
+  background: #1f1f1f;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.25);
+}
+
+.rider-screen {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 28px;
+  background: #ffffff;
+  color: #1f1f1f;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.rider-status {
+  flex: none;
+  height: 22px;
+  padding: 4px 18px 0;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.rider-appbar {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 14px;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.rider-body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 14px;
+  overflow-wrap: break-word;
+}
+
+.rider-banner {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 5 / 2;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #e8eefc;
+}
+
+.rider-banner img,
+.rider-popup-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.rider-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 8px;
+  color: #8c8c8c;
+  font-size: 12px;
+  text-align: center;
+}
+
+.rider-more {
+  margin-top: 4px;
+  color: #1d4ed8;
+  font-size: 12px;
+}
+
+.rider-search {
+  margin: 14px 0 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #f5f5f5;
+  color: #8c8c8c;
+}
+
+.rider-map {
+  position: relative;
+  height: 200px;
+  border-radius: 10px;
+  background:
+    linear-gradient(90deg, rgba(0, 0, 0, 0.04) 1px, transparent 1px) 0 0 / 28px 28px,
+    linear-gradient(rgba(0, 0, 0, 0.04) 1px, transparent 1px) 0 0 / 28px 28px,
+    #eef3ea;
+}
+
+.rider-book {
+  margin-top: 12px;
+  padding: 10px;
+  border-radius: 10px;
+  background: #1d4ed8;
+  color: #ffffff;
+  font-weight: 600;
+  text-align: center;
+}
+
+.rider-bubble {
+  position: absolute;
+  top: 24px;
+  left: 16px;
+  right: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.rider-bubble::after {
+  content: "";
+  position: absolute;
+  bottom: -6px;
+  left: 28px;
+  border: 6px solid transparent;
+  border-bottom: 0;
+  border-top-color: #ffffff;
+}
+
+.rider-bubble img {
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.rider-dim {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.rider-popup {
+  width: 100%;
+  max-height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #ffffff;
+}
+
+.rider-popup-image {
+  aspect-ratio: 4 / 5;
+  background: #e8eefc;
+}
+
+.rider-popup-text {
+  min-height: 0;
+  overflow-y: auto;
+  padding: 16px;
+}
+
+.rider-popup-actions {
+  flex: none;
+  display: flex;
+  border-top: 1px solid #f0f0f0;
+  font-size: 12px;
+}
+
+.rider-popup-actions span {
+  flex: 1;
+  padding: 10px 8px;
+  text-align: center;
+}
+
+.rider-popup-actions span + span {
+  border-left: 1px solid #f0f0f0;
+  font-weight: 600;
+}
+
+.rider-title {
+  margin: 0 0 4px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.rider-date {
+  margin-bottom: 12px;
+  color: #8c8c8c;
+  font-size: 12px;
+}
+
+.rider-chip {
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 0 8px;
+  border-radius: 10px;
+  background: #f0f5ff;
+  color: #1d4ed8;
+  font-size: 11px;
+}
+
+.rider-question {
+  padding-bottom: 8px;
+  border-bottom: 1px solid #f0f0f0;
+  font-weight: 600;
+}
+
+.rider-question::before {
+  content: "Q. ";
+  color: #1d4ed8;
+}
+
+.rider-answer {
+  padding-top: 8px;
+}
+
+.rider-text > :first-child {
+  margin-top: 0;
+}
+
+.rider-text p {
+  margin: 0 0 8px;
+}
+
+.rider-text h2 {
+  margin: 12px 0 6px;
+  font-size: 16px;
+}
+
+.rider-text h3 {
+  margin: 10px 0 4px;
+  font-size: 14px;
+}
+
+.rider-text ul,
+.rider-text ol {
+  margin: 0 0 8px;
+  padding-left: 20px;
+}
+
+.rider-text blockquote {
+  margin: 0 0 8px;
+  padding-left: 10px;
+  border-left: 3px solid #d9d9d9;
+  color: #595959;
+}
+
+.rider-text hr {
+  margin: 10px 0;
+  border: 0;
+  border-top: 1px solid #f0f0f0;
+}
+
+.rider-text a {
+  color: #1d4ed8;
+}

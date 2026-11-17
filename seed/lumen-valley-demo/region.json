@@ -1,0 +1,22 @@
+{
+  "code": "LV",
+  "name": {
+    "en": "Lumen Valley Demo",
+    "ko": "루멘 밸리 데모"
+  },
+  "country_code": "US",
+  "timezone": "America/Los_Angeles",
+  "default_locale": "en",
+  "currency": "USD",
+  "distance_unit": "mi",
+  "phone_country_code": "+1",
+  "minor_age_threshold": 18,
+  "map_center": {
+    "lat": 38.42,
+    "lng": -121.4005
+  },
+  "map_zoom": 14,
+  "is_active": true,
+  "plate_pattern": "^[1-9][A-Z]{3}[0-9]{3}$",
+  "first_day_of_week": 6
+}

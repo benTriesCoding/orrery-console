@@ -1,0 +1,22 @@
+{
+  "code": "DJ",
+  "name": {
+    "ko": "대전 데모",
+    "en": "Daejeon Demo"
+  },
+  "country_code": "KR",
+  "timezone": "Asia/Seoul",
+  "default_locale": "ko",
+  "currency": "KRW",
+  "distance_unit": "km",
+  "phone_country_code": "+82",
+  "minor_age_threshold": 19,
+  "map_center": {
+    "lat": 36.3711,
+    "lng": 127.3543
+  },
+  "map_zoom": 14,
+  "is_active": true,
+  "plate_pattern": "^([가-힣]{2})?\\d{2,3}[가-힣]\\d{4}$",
+  "first_day_of_week": 6
+}

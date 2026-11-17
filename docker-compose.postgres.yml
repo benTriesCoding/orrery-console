@@ -1,0 +1,34 @@
+# PostgreSQL instead of SQLite (PLAN 12.3, NFR-PORT-01, D-181). Run from the repository
+# root, on top of docker-compose.yml:
+#
+#   docker compose -f docker-compose.yml -f docker-compose.postgres.yml up
+#
+# The api then keeps its data in PostgreSQL 16 (volume orrery-pgdata) instead of the
+# SQLite file; uploads stay in the orrery-data volume. The database is not published on
+# any port: only the api container reaches it. `docker compose -f docker-compose.yml
+# -f docker-compose.postgres.yml down -v` deletes it. Without this file nothing changes.
+services:
+  db:
+    image: postgres:16.15-alpine
+    environment:
+      POSTGRES_USER: orrery
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-orrery-demo-db}
+      POSTGRES_DB: orrery
+    volumes:
+      - orrery-pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "orrery", "-d", "orrery"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+
+  api:
+    environment:
+      DATABASE_URL: postgresql+asyncpg://orrery:${POSTGRES_PASSWORD:-orrery-demo-db}@db:5432/orrery
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  orrery-pgdata:

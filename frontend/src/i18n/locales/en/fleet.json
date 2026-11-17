@@ -1,0 +1,103 @@
+{
+  "operator": {
+    "field": {
+      "name": "Name",
+      "address": "Address",
+      "phone": "Phone",
+      "businessRegNo": "Business registration no.",
+      "license": "License",
+      "registeredAt": "Registered"
+    },
+    "newTitle": "Register operator",
+    "title": "Operator {name}",
+    "license": {
+      "download": "Download",
+      "none": "No file",
+      "current": "Current file",
+      "choose": "Choose file",
+      "replace": "Replace file",
+      "remove": "Remove",
+      "hint": "PDF, JPG or PNG, at most 5 MB. Uploaded when you save.",
+      "selected": "Selected: {name}"
+    },
+    "phoneHint": "Masked numbers stay unchanged unless you type a new one."
+  },
+  "driver": {
+    "field": {
+      "operator": "Operator",
+      "name": "Name",
+      "mobile": "Mobile",
+      "defaultVehicle": "Default vehicle",
+      "status": "Status",
+      "registeredAt": "Registered"
+    },
+    "newTitle": "Register driver",
+    "title": "Driver {name}",
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "noVehicle": "No default vehicle",
+    "vehicleHint": "A vehicle of the driver's operator. The live map shows the driver on it.",
+    "deactivateTitle": "Deactivate {name}?",
+    "deactivateText": "The driver is no longer assigned to a vehicle in the live service. Past trips keep their driver.",
+    "statusChanged": "{name}: {status}",
+    "mobileHint": "Masked numbers stay unchanged unless you type a new one."
+  },
+  "vehicle": {
+    "field": {
+      "operator": "Operator",
+      "displayName": "Name",
+      "plateNumber": "Plate number",
+      "model": "Model",
+      "modelYear": "Model year",
+      "capacity": "Seats",
+      "wheelchairSpaces": "Wheelchair spaces",
+      "fuelType": "Fuel",
+      "fuelEfficiency": "Fuel efficiency",
+      "fuelEfficiencyUnit": "Unit",
+      "status": "Status",
+      "registeredAt": "Registered"
+    },
+    "newTitle": "Register vehicle",
+    "title": "Vehicle {name}",
+    "plateHint": "Must match this region's plate format.",
+    "statusChanged": "{name}: {status}",
+    "maintenanceTitle": "Send {name} to maintenance?",
+    "deactivateTitle": "Deactivate {name}?",
+    "offMapText": "The vehicle leaves the live map, and calls assigned to it are cancelled.",
+    "trips": {
+      "title": "Last 20 trips",
+      "empty": "No trips yet",
+      "open": "Open in Trip history",
+      "time": "Time",
+      "route": "Route",
+      "distance": "Distance"
+    }
+  },
+  "status": {
+    "active": "Active",
+    "maintenance": "Maintenance",
+    "inactive": "Inactive"
+  },
+  "action": {
+    "activate": "Activate",
+    "maintenance": "Maintenance",
+    "deactivate": "Deactivate"
+  },
+  "fuel": {
+    "diesel": "Diesel",
+    "gasoline": "Gasoline",
+    "lpg": "LPG",
+    "cng": "CNG",
+    "hybrid": "Hybrid",
+    "electric": "Electric",
+    "hydrogen": "Hydrogen"
+  },
+  "unit": {
+    "km_per_l": "km/L",
+    "km_per_kwh": "km/kWh",
+    "km_per_kg": "km/kg",
+    "mpg": "mpg"
+  }
+}

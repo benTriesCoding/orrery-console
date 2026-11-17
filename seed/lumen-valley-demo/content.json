@@ -1,0 +1,101 @@
+{
+  "notices": [
+    {
+      "key": "notice-welcome-en",
+      "locale": "en",
+      "title": "Welcome to the Lumen Valley on-demand shuttle",
+      "body": "<p>The <strong>on-demand shuttle</strong> now serves the whole Lumen Valley demo area.</p><ul><li><p>Service hours: every day, 6:00 AM - 10:00 PM</p></li><li><p>Choose your pickup and drop-off stops in the app and tap Request.</p></li></ul><p>This notice is invented for the demo.</p>",
+      "status": "on"
+    },
+    {
+      "key": "notice-stop-en",
+      "locale": "en",
+      "title": "Temporary stop at Riverbend Plaza",
+      "body": "<p>While the plaza entrance is being rebuilt, the stop has moved to the parking lot on the east side.</p>",
+      "status": "on"
+    },
+    {
+      "key": "notice-holiday-en",
+      "locale": "en",
+      "title": "Holiday service hours",
+      "body": "<p>On public holidays the shuttle runs from 8:00 AM to 8:00 PM.</p>",
+      "status": "off"
+    }
+  ],
+  "banners": [
+    {
+      "key": "banner-service-en",
+      "locale": "en",
+      "title": "Ride the Lumen Valley shuttle",
+      "image": "images/banner-service.png",
+      "link_url": "https://example.com/demo/lumen-valley",
+      "status": "on"
+    },
+    {
+      "key": "banner-app-en",
+      "locale": "en",
+      "title": "Book a ride ahead in the app",
+      "image": "images/banner-app.png",
+      "link_url": "https://example.com/demo/lumen-valley/app",
+      "status": "on"
+    }
+  ],
+  "spot_bubbles": [
+    {
+      "key": "bubble-reserve-en",
+      "locale": "en",
+      "title": "You can book a ride ahead",
+      "status": "on"
+    },
+    {
+      "key": "bubble-wheelchair-en",
+      "locale": "en",
+      "title": "Wheelchair spaces on every shuttle",
+      "status": "on"
+    }
+  ],
+  "popups": [
+    {
+      "key": "popup-app-en",
+      "locale": "en",
+      "title": "Book your ride in the app",
+      "popup_type": "image",
+      "image": "images/banner-app.png",
+      "status": "on"
+    },
+    {
+      "key": "popup-survey-en",
+      "locale": "en",
+      "title": "Tell us how we are doing",
+      "popup_type": "text",
+      "body": "<p>Answer three short questions after your next ride and help us improve the service.</p>",
+      "status": "off"
+    }
+  ],
+  "faq": [
+    {
+      "key": "faq-call-en",
+      "locale": "en",
+      "category": "Booking",
+      "title": "How do I request a ride?",
+      "body": "<p>Choose your pickup and drop-off stops in the app and tap <strong>Request</strong>. The nearest shuttle is assigned.</p>",
+      "status": "on"
+    },
+    {
+      "key": "faq-fare-en",
+      "locale": "en",
+      "category": "Fares",
+      "title": "How do I pay?",
+      "body": "<p>Pay in the app with a saved card. Riders under 18 ride at a reduced fare.</p>",
+      "status": "on"
+    },
+    {
+      "key": "faq-wheelchair-en",
+      "locale": "en",
+      "category": "Accessibility",
+      "title": "Can I travel with a wheelchair?",
+      "body": "<p>Yes. Every shuttle has two wheelchair spaces and a ramp. Mention it when you book.</p>",
+      "status": "on"
+    }
+  ]
+}

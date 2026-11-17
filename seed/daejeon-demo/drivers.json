@@ -1,0 +1,58 @@
+[
+  {
+    "key": "driver-1",
+    "operator": "hanbit-transit",
+    "name": "박영일",
+    "phone": "010-0000-0001",
+    "default_vehicle": "DJ01",
+    "registered_at": "2026-01-12T00:00:00Z"
+  },
+  {
+    "key": "driver-2",
+    "operator": "hanbit-transit",
+    "name": "김서윤",
+    "phone": "010-0000-0002",
+    "default_vehicle": "DJ02",
+    "registered_at": "2026-01-12T00:00:00Z"
+  },
+  {
+    "key": "driver-3",
+    "operator": "hanbit-transit",
+    "name": "최지영",
+    "phone": "010-0000-0003",
+    "default_vehicle": "DJ03",
+    "registered_at": "2026-01-12T00:00:00Z"
+  },
+  {
+    "key": "driver-4",
+    "operator": "hanbit-transit",
+    "name": "서지연",
+    "phone": "010-0000-0004",
+    "default_vehicle": "DJ04",
+    "registered_at": "2026-01-12T00:00:00Z"
+  },
+  {
+    "key": "driver-5",
+    "operator": "hanbit-transit",
+    "name": "최서현",
+    "phone": "010-0000-0005",
+    "default_vehicle": "DJ05",
+    "registered_at": "2026-01-12T00:00:00Z"
+  },
+  {
+    "key": "driver-6",
+    "operator": "hanbit-transit",
+    "name": "김지은",
+    "phone": "010-0000-0006",
+    "default_vehicle": "DJ06",
+    "registered_at": "2026-01-12T00:00:00Z"
+  },
+  {
+    "key": "driver-7",
+    "operator": "hanbit-transit",
+    "name": "송정수",
+    "phone": "010-0000-0007",
+    "default_vehicle": null,
+    "registered_at": "2026-01-12T00:00:00Z"
+  }
+]

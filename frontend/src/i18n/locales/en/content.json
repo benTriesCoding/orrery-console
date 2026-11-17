@@ -1,0 +1,204 @@
+{
+  "field": {
+    "language": "Language",
+    "title": "Title",
+    "body": "Content",
+    "status": "Status",
+    "registered": "Registered",
+    "lastChanged": "Last changed",
+    "image": "Image",
+    "link": "Link",
+    "window": "Publish window",
+    "from": "From",
+    "until": "Until",
+    "shown": "In the app",
+    "order": "Order",
+    "popupType": "Type",
+    "imageOrText": "Image",
+    "category": "Category"
+  },
+  "status": {
+    "on": "ON",
+    "off": "OFF"
+  },
+  "notice": {
+    "register": "Register notice",
+    "newTitle": "New notice",
+    "listName": "Notices",
+    "titleField": "Title",
+    "bodyField": "Content",
+    "deleteTitle": "Delete this notice?",
+    "deleteText": "\"{title}\" is removed from the rider app at once. This cannot be undone.",
+    "deleted": "Notice deleted"
+  },
+  "editor": {
+    "toolbar": "Formatting",
+    "bold": "Bold",
+    "italic": "Italic",
+    "underline": "Underline",
+    "strike": "Strikethrough",
+    "heading2": "Heading",
+    "heading3": "Subheading",
+    "bulletList": "Bulleted list",
+    "orderedList": "Numbered list",
+    "blockquote": "Quote",
+    "horizontalRule": "Divider",
+    "link": "Link",
+    "undo": "Undo",
+    "redo": "Redo",
+    "linkTitle": "Link",
+    "linkUrl": "Address",
+    "linkApply": "Apply",
+    "linkRemove": "Remove link",
+    "linkInvalid": "Enter an address that starts with https://, http:// or mailto:.",
+    "count": "{count, number} / {max, number} characters",
+    "loading": "Loading the editor"
+  },
+  "visibility": {
+    "off": "OFF",
+    "scheduled": "Scheduled",
+    "showing": "Showing",
+    "ended": "Ended"
+  },
+  "image": {
+    "none": "No image",
+    "choose": "Choose image",
+    "replace": "Replace image",
+    "remove": "Remove image",
+    "undo": "Undo",
+    "keep": "Keep image"
+  },
+  "order": {
+    "up": "Move \"{title}\" up",
+    "down": "Move \"{title}\" down",
+    "hint": "To change the order, choose a language and keep the rider app's order (no column sorted)."
+  },
+  "publish": {
+    "button": "Publish",
+    "last": "Last published {when} by {who} ({count, plural, one {# item} other {# items}})",
+    "never": "Not published yet",
+    "changed": "Changes not published",
+    "confirmTitle": "Publish {count, plural, =0 {nothing} one {# item} other {# items}} to the rider app?",
+    "confirmText": "The rider app will show {count, plural, =0 {no items of this kind} one {this ON item} other {these # ON items, in this order}}, each in its language and publish window. OFF items are taken off it.",
+    "done": "Published {count, plural, one {# item} other {# items}}"
+  },
+  "popupType": {
+    "image": "Image",
+    "text": "Text"
+  },
+  "article": {
+    "delete": "Delete",
+    "statusHint": "ON shows it in the rider app."
+  },
+  "faq": {
+    "register": "Register FAQ",
+    "newTitle": "New FAQ",
+    "listName": "FAQ",
+    "titleField": "Question",
+    "bodyField": "Answer",
+    "categoryHint": "Choose one in use or type a new one.",
+    "deleteTitle": "Delete this FAQ item?",
+    "deleteText": "\"{title}\" is removed from the rider app at once. This cannot be undone.",
+    "deleted": "FAQ item deleted"
+  },
+  "ordered": {
+    "kind": {
+      "banner": "top banner",
+      "spot_bubble": "spot bubble",
+      "popup": "popup"
+    },
+    "listName": {
+      "banner": "Top banners",
+      "spot_bubble": "Spot bubbles",
+      "popup": "Popups"
+    },
+    "register": {
+      "banner": "Register banner",
+      "spot_bubble": "Register spot bubble",
+      "popup": "Register popup"
+    },
+    "newTitle": "New {kind}",
+    "statusHint": "ON items reach the rider app at the next Publish.",
+    "imageHint": {
+      "banner": "PNG or JPG, at most {max_mb} MB. Wide images work best (750 × 300 px). Required to turn a banner ON.",
+      "spot_bubble": "Optional. PNG or JPG, at most {max_mb} MB.",
+      "popup": "Image popups: PNG or JPG, at most {max_mb} MB; required to turn the popup ON."
+    },
+    "linkHint": "Where a tap leads; https:// or http://. Leave empty for none.",
+    "windowHint": "Both are optional; times are in the region's time ({zone}).",
+    "deleteTitle": "Delete this {kind}?",
+    "deleteText": "\"{title}\" is deleted for good. The rider app keeps showing it until the next Publish.",
+    "deleted": "Deleted"
+  },
+  "version": {
+    "app": {
+      "rider": "Rider app",
+      "driver": "Driver app"
+    },
+    "platform": {
+      "android": "Android",
+      "ios": "iOS"
+    },
+    "field": {
+      "app": "App",
+      "platform": "Platform",
+      "name": "Version name",
+      "code": "Version code",
+      "minimum": "Minimum required code",
+      "download": "Download link",
+      "uploaded": "Upload date",
+      "notes": "Release notes",
+      "registeredBy": "Registered by"
+    },
+    "current": "Current versions",
+    "currentItem": "{name} (code {code, number})",
+    "currentMinimum": "Minimum required: {code, number}",
+    "noCurrent": "No version registered yet.",
+    "register": "Register version",
+    "newTitle": "New app version",
+    "detailTitle": "{app} {platform} {name}",
+    "codeHint": "The build number; higher than {latest, number}, the latest of this app on this platform.",
+    "codeHintFirst": "The build number of this release.",
+    "minimumHint": "Builds below this code must update before they can be used.",
+    "readOnlyHint": "Versions are registered once and never changed.",
+    "search": "Version name"
+  },
+  "bulk": {
+    "on": "Turn ON",
+    "off": "Turn OFF",
+    "delete": "Delete",
+    "onTitle": "Turn {count, plural, one {the checked item} other {the # checked items}} ON?",
+    "offTitle": "Turn {count, plural, one {the checked item} other {the # checked items}} OFF?",
+    "onText": "They are shown in the rider app at once (home content and popups: after the next Publish).",
+    "onTextNotice": "They are shown in the rider app at once.",
+    "offText": "They are no longer shown in the rider app (home content and popups: after the next Publish).",
+    "offTextNotice": "They are no longer shown in the rider app.",
+    "deleteTitle": "Delete {count, plural, one {the checked item} other {the # checked items}}?",
+    "deleteText": "This cannot be undone.",
+    "doneOn": "{count, plural, =0 {Nothing changed: already ON} one {# item turned ON} other {# items turned ON}}",
+    "doneOff": "{count, plural, =0 {Nothing changed: already OFF} one {# item turned OFF} other {# items turned OFF}}",
+    "doneDelete": "{count, plural, one {# item deleted} other {# items deleted}}",
+    "checkRow": "Check \"{title}\""
+  },
+  "preview": {
+    "open": "Preview",
+    "title": "Rider app preview",
+    "close": "Close",
+    "note": "As the rider app shows it in {language}. The real app may differ slightly.",
+    "unsaved": "Includes changes not saved yet",
+    "noImage": "No image yet",
+    "outsideWindow": "Outside its publish window: the app does not show it now.",
+    "off": "OFF: the app does not show it.",
+    "phone": "Phone screen",
+    "app": {
+      "home": "Home",
+      "where": "Where to?",
+      "book": "Book a ride",
+      "notices": "Notices",
+      "faq": "FAQ",
+      "close": "Close",
+      "hideToday": "Don't show again today",
+      "more": "Learn more"
+    }
+  }
+}

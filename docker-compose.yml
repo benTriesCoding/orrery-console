@@ -1,0 +1,64 @@
+# Orrery Console with Docker (PLAN 7.3, NFR-MNT-02).
+#
+#   Copy-Item .env.example .env      (macOS/Linux: cp .env.example .env)
+#   docker compose up
+#
+# Then open http://localhost:8080 (WEB_PORT in .env). Stop with Ctrl+C or
+# `docker compose down`; `docker compose down -v` also deletes the database.
+name: orrery-console
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    image: orrery-console-api:local
+    # Rebuild (from cache, quick when nothing changed) on every `up`, so the containers
+    # always run the code in this folder.
+    pull_policy: build
+    env_file: .env
+    environment:
+      # The container's own paths. The .env values for these are for running without
+      # Docker, so they are replaced here.
+      DATABASE_URL: sqlite+aiosqlite:////app/backend/data/orrery.db
+      UPLOAD_DIR: /app/backend/data/uploads
+      SEED_DIR: /app/seed
+    volumes:
+      - orrery-data:/app/backend/data
+    healthcheck:
+      # /api/v1/health answers 503 when the database or the provider fails.
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/v1/health', timeout=4)"
+      interval: 5s
+      timeout: 5s
+      retries: 6
+      start_period: 120s
+    restart: unless-stopped
+
+  web:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    image: orrery-console-web:local
+    pull_policy: build
+    environment:
+      # The same tile source as the api, for the Content-Security-Policy (D-038).
+      MAP_TILE_URL: ${MAP_TILE_URL:-}
+    ports:
+      # Only this computer can open the console (the demo passwords are public).
+      - "127.0.0.1:${WEB_PORT:-8080}:80"
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1/"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+    restart: unless-stopped
+
+volumes:
+  orrery-data:

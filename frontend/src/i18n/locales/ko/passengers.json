@@ -1,0 +1,46 @@
+{
+  "field": {
+    "signedUpAt": "가입일시",
+    "publicId": "승객 ID",
+    "nickname": "닉네임",
+    "minor": "미성년자",
+    "signupType": "가입 유형",
+    "email": "이메일",
+    "phone": "전화번호",
+    "status": "상태"
+  },
+  "signupType": {
+    "app_email": "앱(이메일)",
+    "app_phone": "앱(휴대전화)",
+    "app_social": "앱(소셜 로그인)",
+    "staff_registered": "상담원 등록"
+  },
+  "minor": {
+    "yes": "Y",
+    "no": "N"
+  },
+  "status": {
+    "active": "이용 중",
+    "suspended": "이용 정지",
+    "withdrawn": "탈퇴"
+  },
+  "title": "승객 {id}",
+  "contact": {
+    "reveal": "연락처 전체 보기",
+    "auditNote": "연락처 전체 보기는 감사 로그에 기록됩니다.",
+    "shown": "전체 연락처가 표시되었습니다. 이 조회는 감사 로그에 기록되었습니다."
+  },
+  "calls": {
+    "title": "호출 내역",
+    "requestedAt": "요청 시각",
+    "bookingType": "유형",
+    "status": "상태",
+    "route": "승차 → 하차",
+    "vehicle": "호차",
+    "empty": "호출 내역이 없습니다."
+  },
+  "inquiries": {
+    "title": "문의 내역",
+    "empty": "문의 내역이 없습니다."
+  }
+}

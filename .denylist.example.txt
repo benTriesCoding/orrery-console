@@ -1,0 +1,10 @@
+# Deny-list (NFR-CONF-01, D-011) - FORMAT EXAMPLE ONLY.
+#
+# All names in demo data are invented. Copy this file to .denylist.txt
+# (git-ignored) and put one term per line that must never appear in the
+# repository: real names of people, organizations, places or products, domains,
+# URLs. Matching is case-insensitive and finds the term anywhere in a line or a
+# file name. Lines starting with # are comments.
+#
+# Avoid very short terms (2-3 letters): they also match ordinary code words.
+# Never commit .denylist.txt and never paste its terms into chat or issues.

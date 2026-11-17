@@ -1,0 +1,141 @@
+{
+  "call": {
+    "status": {
+      "requested": "Requested",
+      "assigned": "Assigned",
+      "waiting_pickup": "Vehicle on its way",
+      "on_board": "On board",
+      "completed": "Completed",
+      "cancelled_rider": "Cancelled by rider",
+      "cancelled_system": "Cancelled by system",
+      "no_show": "No-show"
+    },
+    "bookingType": {
+      "on_demand": "On demand",
+      "reservation": "Reservation"
+    },
+    "channel": {
+      "app": "App",
+      "phone": "Phone",
+      "staff": "Staff"
+    },
+    "stage": {
+      "in_progress": "In progress",
+      "reserved": "Reserved",
+      "completed": "Completed"
+    },
+    "field": {
+      "requestedAt": "Requested",
+      "bookingType": "Type",
+      "reservedFor": "Reserved for",
+      "nickname": "Nickname",
+      "passengerId": "Passenger ID",
+      "phoneLast4": "Phone (last 4)",
+      "status": "Status",
+      "vehiclePlate": "Vehicle no.",
+      "vehicleName": "Vehicle",
+      "pickupStop": "Pickup stop",
+      "dropoffStop": "Drop-off stop",
+      "pickupDropoff": "Picked up / dropped off",
+      "channel": "Channel",
+      "operator": "Operator",
+      "vehicle": "Vehicle",
+      "passenger": "Passenger",
+      "partySize": "Riders",
+      "reservationDate": "Date",
+      "reservationTime": "Time",
+      "estimatedWait": "Expected wait",
+      "pickupWindow": "Pickup window",
+      "cancelReason": "Cancel reason",
+      "registeredBy": "Registered by"
+    },
+    "search": {
+      "passenger": "Passenger ID",
+      "nickname": "Nickname",
+      "phone": "Phone",
+      "vehicle": "Vehicle"
+    },
+    "refresh": "Refresh",
+    "register": "Register call",
+    "registerTitle": "Register a call",
+    "detailTitle": "Call of {passenger}",
+    "staffRegistered": "Registered by staff",
+    "window": "{from}–{until}",
+    "windowShort": "Window {from}–{until}",
+    "passengerSearch": "Type a passenger ID or a phone number",
+    "passengerNone": "No passenger found",
+    "newPassenger": "New passenger",
+    "newPassengerTitle": "Register a passenger",
+    "passengerCreated": "Passenger {id} registered",
+    "mapPick": {
+      "label": "Choose on the map",
+      "pickup": "Pickup",
+      "dropoff": "Drop-off",
+      "hint": "Select a stop on the map to fill in the chosen field.",
+      "mapLabel": "Stops for the call"
+    },
+    "estimate": {
+      "check": "Check wait",
+      "confirm": "Register call",
+      "wait": "Expected wait about {wait} ({vehicle}). Offer the rider a pickup between {from} and {until}, then select Register call to confirm.",
+      "none": "No vehicle can take this call right now. It will wait for one and is cancelled by the system after 30 minutes without a vehicle. Select Register call to confirm.",
+      "reservation": "There is room at this time: pickup between {from} and {until}. A vehicle is chosen 20 minutes before the reserved time. Select Register call to confirm."
+    },
+    "cancel": {
+      "action": "Cancel call",
+      "title": "Cancel this call?",
+      "text": "The rider is no longer picked up. This cannot be undone.",
+      "note": "Note",
+      "keep": "Keep call",
+      "done": "Call cancelled"
+    },
+    "cancelReason": {
+      "rider_request": "The rider asked",
+      "duplicate": "Duplicate call",
+      "entered_by_mistake": "Entered by mistake",
+      "other": "Other"
+    },
+    "reason": {
+      "rider_request": "The rider asked",
+      "duplicate": "Duplicate call",
+      "entered_by_mistake": "Entered by mistake",
+      "rider_cancelled": "Cancelled by the rider in the app",
+      "no_vehicle_available": "No vehicle available",
+      "vehicle_withdrawn": "Vehicle taken out of service",
+      "simulator_restart": "Service restarted",
+      "quote_declined": "The rider declined the pickup window offered",
+      "reservation_full": "No room at the reserved time"
+    }
+  },
+  "inquiry": {
+    "type": {
+      "payment": "Payment",
+      "usage": "Using the service",
+      "lost_item": "Lost item",
+      "driver": "Driver",
+      "other": "Other"
+    },
+    "status": {
+      "pending": "Waiting for an answer",
+      "answered": "Answered"
+    },
+    "field": {
+      "receivedAt": "Received",
+      "passengerId": "Passenger ID",
+      "type": "Type",
+      "title": "Question",
+      "status": "Status",
+      "body": "Message",
+      "answer": "Answer",
+      "answeredBy": "Answered by",
+      "answeredAt": "Answered"
+    },
+    "search": {
+      "title": "Title",
+      "passenger": "Passenger ID"
+    },
+    "detailTitle": "Inquiry from {passenger}",
+    "saveAnswer": "Save answer",
+    "answerHint": "The rider sees this answer in the app. Saving again replaces it."
+  }
+}

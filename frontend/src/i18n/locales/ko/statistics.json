@@ -1,0 +1,112 @@
+{
+  "period": "{from} ~ {to} ({zone})",
+  "ownFleet": "소속 운수사 차량의 지표만 표시합니다.",
+  "definitionHint": "카드에 마우스를 올리거나 Tab 키로 선택하면 계산 방법이 표시됩니다.",
+  "filter": {
+    "operator": "운수사"
+  },
+  "group": {
+    "demand": "수요",
+    "service": "서비스",
+    "efficiency": "효율"
+  },
+  "unit": {
+    "ridersPerVehicle": "명/대"
+  },
+  "kpi": {
+    "calls": {
+      "label": "호출",
+      "definition": "기간 중 접수된 호출 건수(처리 결과와 무관)."
+    },
+    "completedTrips": {
+      "label": "운행 완료",
+      "definition": "기간 중 접수된 호출 중 승객 하차까지 완료된 건수."
+    },
+    "ridersServed": {
+      "label": "이용 승객",
+      "definition": "완료된 호출의 탑승 인원 합계."
+    },
+    "cancellations": {
+      "label": "취소",
+      "definition": "승객 또는 시스템이 취소한 호출 건수."
+    },
+    "noShows": {
+      "label": "노쇼",
+      "definition": "허용 시간 안에 승객이 탑승하지 않은 호출 건수."
+    },
+    "distance": {
+      "label": "운행 거리",
+      "definition": "기간 중 출발한 차량 운행의 총 거리."
+    },
+    "avgWait": {
+      "label": "평균 대기 시간",
+      "definition": "완료된 호출의 요청 시각(예약은 예약 시각)부터 승차까지 걸린 평균 시간."
+    },
+    "avgExpectedWaitCancelled": {
+      "label": "취소 호출의 예상 대기 시간",
+      "definition": "취소된 호출에 대해 시스템이 산정했던 예상 대기 시간의 평균."
+    },
+    "detourDistance": {
+      "label": "우회율(거리)",
+      "definition": "완료된 호출의 탑승 거리가 직선 거리보다 평균적으로 얼마나 더 긴지."
+    },
+    "detourTime": {
+      "label": "우회율(시간)",
+      "definition": "완료된 호출의 탑승 시간이 직행보다 평균적으로 얼마나 더 긴지."
+    },
+    "occupancy": {
+      "label": "평균 재차 인원",
+      "definition": "승객 탑승 시간 합계를 휴게를 제외한 차량 운행 시간으로 나눈 값, 즉 차량당 평균 탑승 인원."
+    },
+    "poolingRatio": {
+      "label": "합승률",
+      "definition": "완료된 호출 중 다른 호출과 차량을 함께 이용(합승)한 비율."
+    }
+  },
+  "charts": {
+    "title": "차트",
+    "noCalls": "이 기간에는 호출이 없습니다.",
+    "view": {
+      "label": "{title} 보기 방식",
+      "chart": "차트",
+      "table": "표"
+    },
+    "series": {
+      "calls": "호출",
+      "completed": "완료"
+    },
+    "column": {
+      "outcome": "결과",
+      "calls": "호출",
+      "completed": "완료된 호출",
+      "share": "비율",
+      "hour": "시간대",
+      "day": "날짜"
+    },
+    "outcomes": {
+      "title": "결과별 호출",
+      "caption": "기간 내 호출 {count, plural, other {#건}}"
+    },
+    "outcome": {
+      "completed": "완료",
+      "cancelled_rider": "승객 취소",
+      "cancelled_system": "시스템 취소",
+      "no_show": "미탑승",
+      "open": "진행 중"
+    },
+    "pooling": {
+      "title": "합승률",
+      "caption": "완료된 호출 {count, plural, other {#건}} 중",
+      "pooled": "합승",
+      "solo": "단독 탑승",
+      "centre": "합승"
+    },
+    "hours": {
+      "title": "시간대별 호출",
+      "busiest": "가장 많은 시간대: {hours} ({count, plural, other {#건}})"
+    },
+    "daily": {
+      "title": "일별 추이"
+    }
+  }
+}

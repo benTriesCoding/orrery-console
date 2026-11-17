@@ -1,0 +1,103 @@
+{
+  "operator": {
+    "field": {
+      "name": "운수사명",
+      "address": "주소",
+      "phone": "전화번호",
+      "businessRegNo": "사업자등록번호",
+      "license": "면허증",
+      "registeredAt": "등록일"
+    },
+    "newTitle": "운수사 등록",
+    "title": "운수사 {name}",
+    "license": {
+      "download": "다운로드",
+      "none": "파일 없음",
+      "current": "현재 파일",
+      "choose": "파일 선택",
+      "replace": "파일 교체",
+      "remove": "선택 취소",
+      "hint": "PDF, JPG, PNG 파일, 최대 5MB. 저장할 때 업로드됩니다.",
+      "selected": "선택한 파일: {name}"
+    },
+    "phoneHint": "가려진 번호는 새 번호를 입력하지 않으면 그대로 유지됩니다."
+  },
+  "driver": {
+    "field": {
+      "operator": "운수사",
+      "name": "기사명",
+      "mobile": "휴대전화",
+      "defaultVehicle": "기본 호차",
+      "status": "상태",
+      "registeredAt": "등록일"
+    },
+    "newTitle": "기사 등록",
+    "title": "기사 {name}",
+    "status": {
+      "active": "활성",
+      "inactive": "비활성"
+    },
+    "noVehicle": "기본 호차 없음",
+    "vehicleHint": "기사가 소속된 운수사의 차량입니다. 실시간 지도에 이 차량의 기사로 표시됩니다.",
+    "deactivateTitle": "{name} 기사를 비활성화할까요?",
+    "deactivateText": "실시간 운행에 더 이상 배정되지 않습니다. 지난 운행 기록의 기사 정보는 유지됩니다.",
+    "statusChanged": "{name}: {status}",
+    "mobileHint": "가려진 번호는 새 번호를 입력하지 않으면 그대로 유지됩니다."
+  },
+  "vehicle": {
+    "field": {
+      "operator": "운수사",
+      "displayName": "호차",
+      "plateNumber": "차량 번호",
+      "model": "차종",
+      "modelYear": "연식",
+      "capacity": "정원",
+      "wheelchairSpaces": "휠체어석",
+      "fuelType": "연료",
+      "fuelEfficiency": "연비",
+      "fuelEfficiencyUnit": "단위",
+      "status": "상태",
+      "registeredAt": "등록일"
+    },
+    "newTitle": "차량 등록",
+    "title": "차량 {name}",
+    "plateHint": "이 지역의 차량 번호 형식에 맞아야 합니다.",
+    "statusChanged": "{name}: {status}",
+    "maintenanceTitle": "{name} 차량을 정비 상태로 바꿀까요?",
+    "deactivateTitle": "{name} 차량을 비활성화할까요?",
+    "offMapText": "차량이 실시간 지도에서 사라지고, 배차된 호출은 취소됩니다.",
+    "trips": {
+      "title": "최근 운행 20건",
+      "empty": "운행 기록이 없습니다",
+      "open": "운행 내역에서 보기",
+      "time": "시간",
+      "route": "구간",
+      "distance": "거리"
+    }
+  },
+  "status": {
+    "active": "운행 가능",
+    "maintenance": "정비 중",
+    "inactive": "비활성"
+  },
+  "action": {
+    "activate": "활성화",
+    "maintenance": "정비 전환",
+    "deactivate": "비활성화"
+  },
+  "fuel": {
+    "diesel": "경유",
+    "gasoline": "휘발유",
+    "lpg": "LPG",
+    "cng": "CNG",
+    "hybrid": "하이브리드",
+    "electric": "전기",
+    "hydrogen": "수소"
+  },
+  "unit": {
+    "km_per_l": "km/L",
+    "km_per_kwh": "km/kWh",
+    "km_per_kg": "km/kg",
+    "mpg": "mpg"
+  }
+}
